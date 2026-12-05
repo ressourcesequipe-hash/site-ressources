@@ -1,5 +1,3806 @@
 {
-  "maj": null,
-  "produits": [],
-  "vendus": []
+  "maj": "2026-10-29T19:56:49.622Z",
+  "produits": [
+    {
+      "code": "NRNT",
+      "titre": "Écran d'ordinateur MAGiC 22 pouces – Noir et gris.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran d'ordinateur MAGiC",
+      "modele": "22 pouces – Noir et gris.",
+      "description": "Écran d'ordinateur MAGiC – 22 pouces – Noir et gris.\n\nMoniteur LCD grand format destiné aux usages bureautiques, à la consultation de documents et à la navigation Internet.\n\nConnexion vidéo analogique VGA visible.\n\nPied d'origine inclus et câble vidéo présent.\n\nModèle d'ancienne génération présentant quelques traces normales d'utilisation.\n\nRésolution native et fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "22",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1680 × 1050",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/nrnt-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/nrnt-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T13:06:41.461Z"
+    },
+    {
+      "code": "4YDX",
+      "titre": "Écran Packard Bell  Viseo 230 Ws – 23 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Packard Bell ",
+      "modele": "Viseo 230 Ws – 23 pouces.",
+      "description": "Écran Packard Bell Viseo 230 Ws – 23 pouces.\n\nMoniteur LCD Full HD, résolution 1920 × 1080 pixels, format 16:9.\n\nConnectiques VGA et DVI permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication juin 2009.\n\nAdapté à la bureautique, à la navigation Internet et à la lecture de vidéos.\n\nÉtat esthétique correct, avec quelques traces d'utilisation. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Diagonale",
+          "valeur": "23",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1920 x 1080 (Full HD)",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/4ydx-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/4ydx-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/4ydx-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T12:58:54.556Z"
+    },
+    {
+      "code": "GC76",
+      "titre": "SAMSUNG  S24E450",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "SAMSUNG ",
+      "modele": "S24E450",
+      "description": "Écran plat Samsung orientable avec pied ajustable sur la hauteur. \nRétroéclairage à tube. Dalle TFT\nFull HD",
+      "etat": "B",
+      "prix": 40,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Câble DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Pieds coulissant et réglable sur la hauteur. Écran orientable.",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "24",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1920 x 1080 (Full HD)",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/gc76-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/gc76-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/gc76-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T12:31:47.960Z",
+      "reserve": true
+    },
+    {
+      "code": "9RWC",
+      "titre": "Tablette Samsung Galaxy  Tab E – 9,6 pouces – Blanche.",
+      "categorie": "Tablette",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Tablette Samsung Galaxy ",
+      "modele": "Tab E – 9,6 pouces – Blanche.",
+      "description": "Tablette Samsung Galaxy Tab E – 9,6 pouces – Blanche.\n\n8 Go de stockage, 1,5 Go de RAM, écran 1280 × 800 pixels.\n\nConnexion Wi-Fi, Bluetooth, appareil photo et lecteur de carte microSD.\n\nAndroid 4.4.4 – Système ancien ne bénéficiant plus de mises à jour de sécurité. Compatibilité très limitée avec les applications et services Internet actuels.\n\nAdaptée principalement à des usages simples hors ligne, notamment la consultation de photos, de documents et de contenus compatibles préalablement enregistrés.\n\nBon état esthétique apparent. Batterie et fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 19,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2015",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "1.5",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Quad-core 1,3 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "9,6",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/9rwc-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/9rwc-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T12:30:02.086Z",
+      "reserve": true
+    },
+    {
+      "code": "VXPQ",
+      "titre": "Tablette Samsung Galaxy  Tab E – 9,6 pouces – Blanche.",
+      "categorie": "Tablette",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Tablette Samsung Galaxy ",
+      "modele": "Tab E – 9,6 pouces – Blanche.",
+      "description": "Tablette Samsung Galaxy Tab E – 9,6 pouces – Blanche.\n\n8 Go de stockage, 1,5 Go de RAM, écran 1280 × 800 pixels.\n\nConnexion Wi-Fi, Bluetooth, appareil photo et lecteur de carte microSD.\n\nAndroid 4.4.4 – Système ancien ne bénéficiant plus de mises à jour de sécurité. Compatibilité très limitée avec les applications et services Internet actuels.\n\nAdaptée principalement à des usages simples hors ligne, notamment la consultation de photos, de documents et de contenus compatibles préalablement enregistrés.\n\nBon état esthétique apparent. Batterie et fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 19,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2015",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "1,5",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Quad-core 1,3 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "9,6",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/vxpq-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vxpq-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T12:29:57.818Z",
+      "reserve": true
+    },
+    {
+      "code": "A3KA",
+      "titre": "Asus P302L",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Asus",
+      "modele": "P302L",
+      "description": "Partenaire nomade, idéal étudiant recherches et communication. \nVif grace au ssd\nEn attente de chargeur",
+      "etat": "B",
+      "prix": 120,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2015",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Pas de chargeur",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i3 5010 @ 2Ghz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "4",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "119",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "SSD",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "13",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Bonne",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/a3ka-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/a3ka-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T12:29:26.345Z",
+      "reserve": true
+    },
+    {
+      "code": "V3NG",
+      "titre": "Écran plat",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Écran Compaq W220q – 22 pouces.\n\nMoniteur LCD au format 16:10, résolution 1680 × 1050 pixels.\n\nConnexion VGA et haut-parleurs stéréo intégrés.\n\nPied d'origine inclus. Fabrication juillet 2008.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants avec un ordinateur compatible VGA.\n\nBon état esthétique apparent. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2008",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "22",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1680 * 1050",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/v3ng-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/v3ng-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/v3ng-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-29T09:56:46.827Z"
+    },
+    {
+      "code": "K66E",
+      "titre": "Fujitsu E19-7 LED",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Fujitsu",
+      "modele": "E19-7 LED",
+      "description": "Écran Fujitsu E19-7 LED – 19 pouces.\n\nMoniteur professionnel à dalle IPS et rétroéclairage LED, résolution 1280 × 1024 pixels au format 5:4.\n\nConnectiques VGA et DVI-D, haut-parleurs intégrés.\n\nPied d'origine inclus.\n\nAdapté aux usages bureautiques, à la navigation Internet et aux postes informatiques disposant de connexions compatibles.\n\nBon état esthétique apparent. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1280 × 1024",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "DVI, VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/k66e-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k66e-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k66e-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T19:21:08.090Z"
+    },
+    {
+      "code": "VVWJ",
+      "titre": "Écran Lenovo  Écran Lenovo ",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "Écran Lenovo ",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/vvwj-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vvwj-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vvwj-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T19:12:38.150Z"
+    },
+    {
+      "code": "WJ43",
+      "titre": "Écran Lenovo  ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran d'ordinateur Lenovo ThinkVision – Noir.\n\nMoniteur LCD professionnel équipé de connexions VGA et DVI.\n\nPied de support d'origine inclus et amovible sur la hauteur.\n\nAdapté à la bureautique, à la navigation Internet et à une utilisation avec un ordinateur fixe ou portable disposant d'une connexion compatible.\n\nModèle d'ancienne génération, sans entrée HDMI intégrée visible.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/wj43-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wj43-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wj43-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wj43-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T19:08:49.672Z"
+    },
+    {
+      "code": "XRJH",
+      "titre": "Écran Lenovo  ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran Lenovo ThinkVision professionnel, coloris noir.\n\nMoniteur LCD équipé de connectiques VGA et DVI, adapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nPied d'origine présent. Modèle d'ancienne génération, sans entrée HDMI visible.\n\nÉtat esthétique correct, sous réserve de validation des tests d'affichage.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/xrjh-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/xrjh-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/xrjh-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:25:41.838Z"
+    },
+    {
+      "code": "WCQ6",
+      "titre": "Écran Lenovo ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran Lenovo ThinkVision professionnel, coloris noir.\n\nMoniteur LCD équipé de connectiques VGA et DVI, adapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nPied d'origine présent. Modèle d'ancienne génération, sans entrée HDMI visible.\n\nÉtat esthétique correct, sous réserve de validation des tests d'affichage.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "DVI, VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/wcq6-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wcq6-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wcq6-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:25:30.311Z"
+    },
+    {
+      "code": "KD6F",
+      "titre": "Écran Lenovo ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran Lenovo ThinkVision professionnel, coloris noir.\n\nMoniteur LCD équipé de connectiques VGA et DVI, adapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nPied d'origine présent. Modèle d'ancienne génération, sans entrée HDMI visible.\n\nÉtat esthétique correct, sous réserve de validation des tests d'affichage.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "DVI, VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/kd6f-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/kd6f-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/kd6f-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:25:13.566Z"
+    },
+    {
+      "code": "XKKA",
+      "titre": "Écran Lenovo  ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran Lenovo ThinkVision professionnel, coloris noir.\n\nMoniteur LCD équipé de connectiques VGA et DVI, adapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nPied d'origine présent. Modèle d'ancienne génération, sans entrée HDMI visible.\n\nÉtat esthétique correct, sous réserve de validation des tests d'affichage.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/xkka-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/xkka-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/xkka-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:24:54.148Z"
+    },
+    {
+      "code": "6XP3",
+      "titre": "Écran Lenovo  ThinkVision professionnel, coloris noir.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision professionnel, coloris noir.",
+      "description": "Écran Lenovo ThinkVision professionnel, coloris noir.\n\nMoniteur LCD équipé de connectiques VGA et DVI, adapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nPied d'origine présent. Modèle d'ancienne génération, sans entrée HDMI visible.\n\nÉtat esthétique correct, sous réserve de validation des tests d'affichage.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [
+        {
+          "libelle": "Connectique",
+          "valeur": "DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/6xp3-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6xp3-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6xp3-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:24:34.663Z"
+    },
+    {
+      "code": "TDFP",
+      "titre": "Écran Lenovo  ThinkVision LT1953wA – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision LT1953wA – 19 pouces.",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/tdfp-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/tdfp-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/tdfp-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:19:46.136Z"
+    },
+    {
+      "code": "T9N7",
+      "titre": "Écran Lenovo  ThinkVision LT1953wA – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision LT1953wA – 19 pouces.",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/t9n7-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/t9n7-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/t9n7-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:19:14.986Z"
+    },
+    {
+      "code": "YXCP",
+      "titre": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo",
+      "modele": "ThinkVision LT1953wA – 19 pouces.",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/yxcp-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/yxcp-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/yxcp-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:18:51.345Z"
+    },
+    {
+      "code": "3CFD",
+      "titre": "Écran Lenovo  ThinkVision LT1953wA – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo ",
+      "modele": "ThinkVision LT1953wA – 19 pouces.",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/3cfd-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/3cfd-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/3cfd-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:18:25.682Z"
+    },
+    {
+      "code": "VPVN",
+      "titre": "Écran Lenovo  ThinkVision LT1953wA – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran Lenovo",
+      "modele": " ThinkVision LT1953wA – 19 pouces.",
+      "description": "Écran Lenovo ThinkVision LT1953wA – 19 pouces.\n\nMoniteur LCD à rétroéclairage LED, résolution 1440 × 900 pixels, format 16:10.\n\nConnectiques VGA et DVI-D permettant une utilisation avec des ordinateurs fixes ou portables compatibles.\n\nPied d'origine inclus. Fabrication 2014.\n\nAdapté à la bureautique, à la navigation Internet et aux usages informatiques courants.\n\nQuelques traces d'utilisation sur le boîtier arrière. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA, DVI",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/vpvn-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vpvn-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vpvn-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:17:31.044Z"
+    },
+    {
+      "code": "EWXJ",
+      "titre": "Écran HP  L1908w – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran HP ",
+      "modele": "L1908w – 19 pouces.",
+      "description": "Écran HP L1908w – 19 pouces.\n\nMoniteur LCD au format 16:10, résolution 1440 × 900 pixels, équipé d'une connexion VGA.\n\nPied d'origine inclus.\n\nModèle de 2009, adapté aux usages bureautiques simples avec un ordinateur compatible VGA.\n\nÉtat esthétique correct. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 15,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/ewxj-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/ewxj-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/ewxj-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:14:41.621Z"
+    },
+    {
+      "code": "M4Q3",
+      "titre": "Écran HP  L1908w – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran HP ",
+      "modele": "L1908w – 19 pouces.",
+      "description": "Écran HP L1908w – 19 pouces.\n\nMoniteur LCD au format 16:10, résolution 1440 × 900 pixels, équipé d'une connexion VGA.\n\nPied d'origine inclus.\n\nModèle de 2009, adapté aux usages bureautiques simples avec un ordinateur compatible VGA.\n\nÉtat esthétique correct. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 15,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/m4q3-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/m4q3-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/m4q3-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:14:03.939Z"
+    },
+    {
+      "code": "4GPK",
+      "titre": "Écran HP  L1908w – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran HP ",
+      "modele": "L1908w – 19 pouces.",
+      "description": "Écran HP L1908w – 19 pouces.\n\nMoniteur LCD au format 16:10, résolution 1440 × 900 pixels, équipé d'une connexion VGA.\n\nPied d'origine inclus.\n\nModèle de 2009, adapté aux usages bureautiques simples avec un ordinateur compatible VGA.\n\nÉtat esthétique correct. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 15,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Diagonale",
+          "valeur": "19",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440 × 900",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "VGA, Alimentation",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/4gpk-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/4gpk-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/4gpk-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T18:13:03.366Z"
+    },
+    {
+      "code": "3VCJ",
+      "titre": "Écran HP  L1908w – 19 pouces.",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Écran HP ",
+      "modele": "L1908w – 19 pouces.",
+      "description": "Écran HP L1908w – 19 pouces.\n\nMoniteur LCD au format 16:10, résolution 1440 × 900 pixels, équipé d'une connexion VGA.\n\nPied d'origine inclus.\n\nModèle de 2009, adapté aux usages bureautiques simples avec un ordinateur compatible VGA.\n\nÉtat esthétique correct. Fonctionnement à confirmer après diagnostic.",
+      "etat": "B",
+      "prix": 15,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Résolution",
+          "valeur": "1440*990",
+          "unite": null
+        },
+        {
+          "libelle": "Connectique",
+          "valeur": "VGA",
+          "unite": null
+        },
+        {
+          "libelle": "Pied fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Câbles fournis",
+          "valeur": "Alimentation, VGA",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/3vcj-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/3vcj-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/3vcj-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T17:36:49.339Z"
+    },
+    {
+      "code": "YT34",
+      "titre": "Xiaomi POCO  X3 NFC",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Xiaomi POCO ",
+      "modele": "X3 NFC",
+      "description": "Xiaomi POCO X3 NFC – 64 Go de stockage, 6 Go de RAM.\n\nSmartphone 4G équipé d'un grand écran Full HD+ de 6,67 pouces, d'un appareil photo principal de 64 Mpx et de la technologie NFC.\n\nAndroid 12 – MIUI 14.\n\nDernier correctif de sécurité installé : juin 2023.",
+      "etat": "B",
+      "prix": 89,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2020",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "64",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "6 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Qualcomm Snapdragon 732G – Octa-core 2,3 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "6,67 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/yt34-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/yt34-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T15:07:34.884Z"
+    },
+    {
+      "code": "RDVP",
+      "titre": "Samsung Galaxy  J6 – 32 Go – Or – Double SIM",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J6 – 32 Go – Or – Double SIM",
+      "description": "Samsung Galaxy J6 – 32 Go – Or – Double SIM\n\nSmartphone Samsung Galaxy J6 équipé d'un écran Super AMOLED HD+ de 5,6 pouces, offrant un affichage lumineux et agréable.\n\nCaractéristiques :\n\n- Stockage interne de 32 Go, extensible par carte microSD\n- Mémoire vive de 3 Go\n- Processeur Samsung Exynos 7870 à huit cœurs\n- Android 10 avec interface One UI 2.0\n- Appareil photo arrière de 13 Mpx\n- Caméra frontale de 8 Mpx\n- Compatible 4G, Wi-Fi et Bluetooth\n- Double SIM\n- Lecteur d'empreintes digitales\n- Batterie de 3 000 mAh (capacité nominale d'origine)\n\nTéléphone d'occasion, coloris or, présentant de légères traces d'utilisation. Écran sans fissure apparente et mise sous tension fonctionnelle.\n\nAdapté principalement aux appels, SMS et usages numériques simples. Certaines applications récentes peuvent ne plus être compatibles avec Android 10.",
+      "etat": "B",
+      "prix": 39,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Samsung Galaxy J6 SM-J600G/DS, 32 Go, coloris or. Appareil démarrant correctement, affichage fonctionnel, écran sans fissure apparente. Coque arrière présentant de légères traces d'utilisation. Android 10 avec Samsung One UI 2.0. Double SIM",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Samsung Exynos 7870 – Octa-core 1,6 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5,6 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/rdvp-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/rdvp-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T14:22:27.634Z"
+    },
+    {
+      "code": "6W9V",
+      "titre": "Samsung Galaxy  J6 – 32 Go – Or – Double SIM",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J6 – 32 Go – Or – Double SIM",
+      "description": "Samsung Galaxy J6 – 32 Go – Or – Double SIM\n\nSmartphone Samsung Galaxy J6 équipé d'un écran Super AMOLED HD+ de 5,6 pouces, offrant un affichage lumineux et agréable.\n\nCaractéristiques :\n\n- Stockage interne de 32 Go, extensible par carte microSD\n- Mémoire vive de 3 Go\n- Processeur Samsung Exynos 7870 à huit cœurs\n- Android 10 avec interface One UI 2.0\n- Appareil photo arrière de 13 Mpx\n- Caméra frontale de 8 Mpx\n- Compatible 4G, Wi-Fi et Bluetooth\n- Double SIM\n- Lecteur d'empreintes digitales\n- Batterie de 3 000 mAh (capacité nominale d'origine)\n\nTéléphone d'occasion, coloris or, présentant de légères traces d'utilisation. Écran sans fissure apparente et mise sous tension fonctionnelle.\n\nAdapté principalement aux appels, SMS et usages numériques simples. Certaines applications récentes peuvent ne plus être compatibles avec Android 10.",
+      "etat": "B",
+      "prix": 39,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Samsung Galaxy J6 SM-J600G/DS, 32 Go, coloris or. Appareil démarrant correctement, affichage fonctionnel, écran sans fissure apparente. Coque arrière présentant de légères traces d'utilisation. Android 10 avec Samsung One UI 2.0. Double SIM",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Samsung Exynos 7870 – Octa-core 1,6 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5,6 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/6w9v-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6w9v-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T14:22:09.352Z"
+    },
+    {
+      "code": "K7JT",
+      "titre": "Samsung Galaxy  A02s – 32 Go – Noir.",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "A02s – 32 Go – Noir.",
+      "description": "Samsung Galaxy A02s – 32 Go – Noir.\n\nSmartphone 4G équipé d'un grand écran HD+ de 6,5 pouces, de 3 Go de RAM et d'un processeur Qualcomm Snapdragon 450.\n\nTriple appareil photo arrière de 13 Mpx + 2 Mpx + 2 Mpx.\n\nBatterie d'origine de 5 000 mAh, double SIM, Wi-Fi, Bluetooth et stockage extensible par carte microSD.\n\nAndroid 12 – One UI Core 4.1.\n\nÉtat esthétique correct avec quelques traces d'utilisation visibles sur la coque arrière.\n\nAdapté aux appels, SMS, navigation Internet et applications compatibles, dans les limites de ses performances et de son ancienneté.",
+      "etat": "B",
+      "prix": 49,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2021",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Qualcomm Snapdragon 450 – Octa-core 1,8 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "6,5",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/k7jt-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k7jt-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k7jt-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k7jt-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T13:58:54.575Z"
+    },
+    {
+      "code": "ERRT",
+      "titre": "Samsung Galaxy  J5 (2016) DUO",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J5 (2016) DUO",
+      "description": "Samsung Galaxy J5 (2016) DUO – Coloris or.\n\nSmartphone 4G équipé d'un écran Super AMOLED HD de 5,2 pouces, de 16 Go de stockage et de 2 Go de RAM.\n\nAppareil photo arrière 13 Mpx, caméra avant 5 Mpx, Wi-Fi, Bluetooth, GPS et emplacement pour carte microSD.\n\nAndroid 7.1.1 – Système ancien, avec compatibilité limitée pour certaines applications récentes.\n\nConvient principalement aux appels, SMS et utilisations simples compatibles avec cette version d'Android.",
+      "etat": "B",
+      "prix": 29,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2016",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "16",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "2 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Qualcomm Snapdragon 410 – Quad-core 1,2 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5,2",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/errt-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/errt-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T13:58:31.779Z"
+    },
+    {
+      "code": "WGFC",
+      "titre": "Apple  iPhone 6 – 16 Go – blanc.",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Apple ",
+      "modele": "iPhone 6 – 16 Go – blanc.",
+      "description": "Apple iPhone 6 – 16 Go – blanc.\n\nSmartphone 4G équipé d'un écran Retina HD de 4,7 pouces, d'un processeur Apple A8, de 1 Go de RAM et d'un appareil photo de 8 Mpx.\n\niOS 12.5.8 – Ancienne génération, compatibilité limitée avec les applications récentes.\n\nÉtat esthétique satisfaisant : traces d'utilisation et marques d'usure visibles sur la coque arrière et les contours.\n\nBoîte d'origine fournie.\n\nAdapté principalement aux appels, SMS et fonctions de base compatibles.",
+      "etat": "B",
+      "prix": 29,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Boite d'origine ",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "16",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "iOS",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "1",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Apple A8 – Dual-core 1,4 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "4,7",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/wgfc-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wgfc-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wgfc-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T13:34:23.775Z"
+    },
+    {
+      "code": "AWXP",
+      "titre": "Samsung Galaxy  XCover 4 ",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "XCover 4 ",
+      "description": "Samsung Galaxy XCover 4 – Smartphone renforcé 4G.\n\n16 Go de stockage, 2 Go de RAM, écran HD de 5 pouces.\n\nRésistant à l'eau et à la poussière selon la certification IP68 d'origine (étanchéité non garantie après usage).\n\nAppareil photo 13 Mpx, NFC, emplacement pour carte microSD et batterie amovible.\n\nAndroid 9 – Système ancien ne bénéficiant plus des mises à jour de sécurité habituelles.\n\nAdapté aux appels, SMS et usages simples, sous réserve de compatibilité des applications.",
+      "etat": "B",
+      "prix": 39,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2017",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "16",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "2 GO",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Samsung Exynos 7570 – Quad-core 1,4 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/awxp-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/awxp-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-28T13:20:43.218Z"
+    },
+    {
+      "code": "C9M6",
+      "titre": "SAMSUNG  Galaxy Tab A 9.7",
+      "categorie": "Tablette",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "SAMSUNG ",
+      "modele": "Galaxy Tab A 9.7",
+      "description": "Tablette Samsung Galaxy Tab A 9.7 – 32 Go\n\nIdéale pour les loisirs numériques du quotidien : lecture de la presse en ligne, mots fléchés, mots croisés, sudoku, jeux de réflexion, consultation de photos et vidéos.\n\n- Écran : 9,7 pouces\n- Stockage : 32 Go\n- Connexion : Wi-Fi\n- État : Bon état esthétique\n\nAppareil d'ancienne génération : certaines applications récentes peuvent ne pas être compatibles. Utilisation via navigateur ou applications compatibles.\n\n♻️ Une seconde vie avec Ressources Recyclerie !\n\nPrix : 45 €",
+      "etat": "B",
+      "prix": 45,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2015",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur ",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "1.5",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "9,7 pouce",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/c9m6-1.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-23T19:01:34.706Z",
+      "reserve": true
+    },
+    {
+      "code": "W9YP",
+      "titre": "Dell Latitude 3380",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Dell",
+      "modele": "Latitude 3380",
+      "description": "Pc nomade tout terrain.\nFort de son ssd de 466 Go il est vif et peut stocker.\nFiabilité Dell ordinateur rapide",
+      "etat": "B",
+      "prix": 160,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2017",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur origine",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i3 6006 @2Ghz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "4",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "466",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "SSD",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "13",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Bonne",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/w9yp-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/w9yp-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/w9yp-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-23T18:58:48.414Z",
+      "reserve": true
+    },
+    {
+      "code": "33CM",
+      "titre": "Lenovo  Ideapad S130-IGM",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Lenovo ",
+      "modele": "Ideapad S130-IGM",
+      "description": "Pc nomade et confortable avec l'écran de 14 pouces.\nParfait pourla communication et les recherches intenet. Plutôt rapide,\nseul petit défaut rayure sur le capot.",
+      "etat": "C",
+      "prix": 100,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur ",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Pentium Silver N5000 [4 coeurs]",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "4",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "56",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "14",
+          "unite": "pouces"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/33cm-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/33cm-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-14T15:09:38.999Z"
+    },
+    {
+      "code": "HJNE",
+      "titre": "Acer TravelLate P236",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Acer",
+      "modele": "TravelLate P236",
+      "description": "Acer Travel Mate, porte bien son nom, pc nomade et robuste en stockage.\nPlutôt vif mêle avec un disque dur, parfait pour association ou particulier étudiant a petit budget.",
+      "etat": "B",
+      "prix": 120,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2016",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur d'origine",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i3 5005 @ 2Ghz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "466",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "13",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Bonne",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/hjne-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/hjne-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/hjne-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-14T12:23:58.198Z"
+    },
+    {
+      "code": "AQGM",
+      "titre": "Huawei DRA-L21",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Huawei",
+      "modele": "DRA-L21",
+      "description": "Téléphone fiable parfait pour une personne qui cherche un petit prix \nAndroid 8.1.0",
+      "etat": "B",
+      "prix": 35,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur 2.4 A",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "16",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "2",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "MT6739",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5.45",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/aqgm-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/aqgm-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/aqgm-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-14T12:19:12.970Z"
+    },
+    {
+      "code": "FH9V",
+      "titre": "HP ENVY 4520",
+      "categorie": "Imprimante et scanner",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "HP",
+      "modele": "ENVY 4520",
+      "description": "Imprimante jet d'encre wifi fonctionne impeccable avec l'application HP smart smartphone tablette et pc ou mac.",
+      "etat": "B",
+      "prix": 30,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Cable alimentation ",
+          "unite": null
+        },
+        {
+          "libelle": "Technologie",
+          "valeur": "Jet d'encre",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Encre noire neuve et couleur moitié ",
+          "unite": null
+        },
+        {
+          "libelle": "Fonctions",
+          "valeur": "Impression, Scanner, Photocopie, Recto-verso, Wi-Fi",
+          "unite": null
+        },
+        {
+          "libelle": "Cartouche fournie",
+          "valeur": "true",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/fh9v-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/fh9v-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/fh9v-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/fh9v-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-14T12:03:50.986Z"
+    },
+    {
+      "code": "MAF9",
+      "titre": "Samsung Galaxy  J6 – 32 Go – Or – Double SIM",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J6 – 32 Go – Or – Double SIM",
+      "description": "Samsung Galaxy J6 – 32 Go – Or – Double SIM\n\nSmartphone Samsung Galaxy J6 équipé d'un écran Super AMOLED HD+ de 5,6 pouces, offrant un affichage lumineux et agréable.\n\nCaractéristiques :\n\n- Stockage interne de 32 Go, extensible par carte microSD\n- Mémoire vive de 3 Go\n- Processeur Samsung Exynos 7870 à huit cœurs\n- Android 10 avec interface One UI 2.0\n- Appareil photo arrière de 13 Mpx\n- Caméra frontale de 8 Mpx\n- Compatible 4G, Wi-Fi et Bluetooth\n- Double SIM\n- Lecteur d'empreintes digitales\n- Batterie de 3 000 mAh (capacité nominale d'origine)\n\nTéléphone d'occasion, coloris or, présentant de légères traces d'utilisation. Écran sans fissure apparente et mise sous tension fonctionnelle.\n\nAdapté principalement aux appels, SMS et usages numériques simples. Certaines applications récentes peuvent ne plus être compatibles avec Android 10.",
+      "etat": "B",
+      "prix": 39,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Samsung Galaxy J6 SM-J600G/DS, 32 Go, coloris or. Appareil démarrant correctement, affichage fonctionnel, écran sans fissure apparente. Coque arrière présentant de légères traces d'utilisation. Android 10 avec Samsung One UI 2.0. Double SIM",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Samsung Exynos 7870 – Octa-core 1,6 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5,6 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/maf9-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/maf9-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:04:41.589Z"
+    },
+    {
+      "code": "4HHY",
+      "titre": "Samsung Galaxy  J6+ 32 Go, coloris rouge.",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J6+ 32 Go, coloris rouge.",
+      "description": "Smartphone Samsung Galaxy J6+ 32 Go, coloris rouge.\n\nDoté d'un grand écran HD+ de 6 pouces, de 3 Go de mémoire vive et d'un processeur Qualcomm Snapdragon 425. Double appareil photo arrière de 13 + 5 Mpx, caméra frontale de 8 Mpx et batterie de 3 300 mAh (capacité d'origine).\n\nCompatible 4G, double SIM, Wi-Fi et Bluetooth.\n\nTéléphone d'occasion présentant de légères traces d'utilisation. Écran sans fissure apparente et mise sous tension fonctionnelle.\n\nSamsung Galaxy J6+ 32 Go – Rouge – Double SIM\n\nSmartphone Samsung équipé d'un grand écran HD+ de 6 pouces, de 3 Go de RAM et d'un processeur Qualcomm Snapdragon 425.\n\n- Android 10 avec interface Samsung One UI 2.0\n- Stockage interne de 32 Go\n- Double appareil photo arrière 13 + 5 Mpx\n- Caméra frontale 8 Mpx\n- Compatible 4G et double SIM\n- Batterie de 3 300 mAh (capacité nominale d'origine)\n\nTéléphone d'occasion présentant de légères traces d'utilisation. Écran sans fissure apparente, mise sous tension fonctionnelle.Convient principalement aux appels, SMS et usages numériques simples. Certaines applications récentes peuvent ne plus être compatibles avec Android 10.",
+      "etat": "B",
+      "prix": 39,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2018",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Samsung Galaxy J6+ SM-J610FN/DS, 32 Go, coloris rouge. Android 10 avec interface Samsung One UI 2.0. Appareil démarrant correctement, écran fonctionnel sans fissure apparente. Coque arrière présentant de légères traces d'utilisation. Double SIM.",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Qualcomm Snapdragon 425 – Quad-core 1,4 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "6 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/4hhy-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/4hhy-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:03:29.679Z"
+    },
+    {
+      "code": "RW9Q",
+      "titre": "Samsung Galaxy  J5 (2016), modèle SM-J510FN, 16 Go,",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Samsung Galaxy ",
+      "modele": "J5 (2016), modèle SM-J510FN, 16 Go,",
+      "description": "Samsung Galaxy J5 (2016) – 16 Go – Noir\n\nSmartphone Samsung équipé d'un écran Super AMOLED HD de 5,2 pouces, d'un processeur Qualcomm Snapdragon 410 et de 2 Go de mémoire vive.\n\nCaractéristiques :\n\n- Stockage interne de 16 Go, extensible par carte microSD\n- Écran Super AMOLED 5,2 pouces\n- Appareil photo arrière 13 Mpx\n- Caméra frontale 5 Mpx\n- Compatible 4G, Wi-Fi et Bluetooth\n- Batterie de 3 100 mAh (capacité d'origine)\n- Android 7.1.1\n\nTéléphone d'occasion présentant plusieurs rayures sur sa coque arrière. Écran sans fissure apparente et mise sous tension fonctionnelle.\n\nModèle ancien principalement destiné à des usages basiques, notamment appels et SMS, après vérification des fonctions téléphoniques. Son système Android n'est plus maintenu et limite fortement la compatibilité et la sécurité des applications actuelles.",
+      "etat": "C",
+      "prix": 20,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2016",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Samsung Galaxy J5 (2016), modèle SM-J510FN, 16 Go, coloris noir. Appareil démarrant correctement, affichage fonctionnel et écran sans fissure apparente. Coque arrière présentant plusieurs rayures et traces d'usure visibles. Android 7.1.1, Samsung Experience 8.5, correctif de sécurité du 1er juin 2018. ",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "16",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "2 Go",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Qualcomm Snapdragon 410 (MSM8916) – Quad-core 1,2 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "5,2 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/rw9q-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/rw9q-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:02:57.910Z"
+    },
+    {
+      "code": "E6CG",
+      "titre": "Xiaomi  Redmi 9C NFC 32 Go, coloris gris",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Xiaomi",
+      "modele": " Redmi 9C NFC 32 Go, coloris gris",
+      "description": "Smartphone Xiaomi Redmi 9C NFC 32 Go, coloris gris, avec coque de protection transparente.\n\nÉquipé d'un grand écran HD+ de 6,53 pouces, d'un processeur MediaTek Helio G35 à huit cœurs, de 2 Go de RAM et d'une batterie de 5 000 mAh de capacité nominale d'origine.\n\nCompatible 4G, NFC, Wi-Fi et Bluetooth. Appareil photo principal de 13 Mpx, lecteur d'empreintes digitales et double SIM.\n\nFonctionne sous Android 11 avec MIUI 12.5.9. Smartphone d'occasion, adapté aux usages quotidiens simples : appels, SMS, navigation et applications compatibles.",
+      "etat": "B",
+      "prix": 49,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2020",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Coque de protection transparente fournie.",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Xiaomi Redmi 9C NFC 32 Go, coloris gris. Appareil démarrant correctement, écran fonctionnel sans fissure apparente. Coque de protection transparente fournie. Android 11, MIUI 12.5.9, correctif de sécurité juillet 2023. ",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "2 Go de RAM + 0,5 Go d'extension virtuelle",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "MediaTek Helio G35 – Octa-core jusqu'à 2,3 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "6,53 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/e6cg-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/e6cg-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/e6cg-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/e6cg-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:02:31.715Z"
+    },
+    {
+      "code": "A9E9",
+      "titre": "Iphone  6",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Iphone",
+      "modele": " 6",
+      "description": "Apple iPhone 6 – 32 Go – Gris sidéral\n\niPhone Apple compact, doté d'un écran Retina HD de 4,7 pouces et d'un stockage interne de 32 Go.\n\nCaractéristiques :\n\n- Écran Retina HD 4,7 pouces\n- Processeur Apple A8 64 bits\n- Mémoire vive de 1 Go\n- Appareil photo arrière 8 Mpx\n- Caméra frontale 1,2 Mpx\n- Compatible 4G, Wi-Fi et Bluetooth\n- Lecteur d'empreintes Touch ID\n- Système iOS 12.5.7\n\nTéléphone d'occasion présentant des rayures sur la coque arrière et des traces d'utilisation. Mise sous tension et affichage fonctionnels.\n\nModèle ancien adapté à des usages limités, notamment appels et SMS, après contrôle. De nombreuses applications récentes ne sont plus compatibles avec cette version d'iOS.",
+      "etat": null,
+      "prix": 29,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2017",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Apple iPhone 6, 32 Go, coloris gris sidéral. Appareil démarrant correctement, affichage fonctionnel, sans fissure évidente sur l'écran. Coque arrière présentant plusieurs rayures et traces d'utilisation. Bouton principal présentant une marque visible. iOS 12.5.7.",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "iOS",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "1 GO",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Apple A8 – Dual-core 1,4 GHz, architecture 64 bits",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "4,7 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/a9e9-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/a9e9-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/a9e9-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:01:47.318Z"
+    },
+    {
+      "code": "H9TG",
+      "titre": " Blackview   BV6000 renforcé, coloris noir et orange",
+      "categorie": "Smartphone",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": " Blackview ",
+      "modele": " BV6000 renforcé, coloris noir et orange",
+      "description": "Smartphone Blackview BV6000 renforcé, coloris noir et orange. Écran HD de 4,7 pouces, stockage 32 Go, mémoire vive 3 Go, processeur huit cœurs et connectivité 4G.\n\nConception robuste, certification IP68 d'origine, double SIM et appareil photo 13 Mpx. Téléphone démarrant correctement, présentant quelques traces d'utilisation.\n\nFonctionne sous Android 6.0, une ancienne version pouvant limiter la compatibilité des applications récentes et ne bénéficiant plus de correctifs de sécurité actuels. Étanchéité non garantie sur ce modèle d'occasion.\nTéléphone fait pour téléphoner",
+      "etat": "B",
+      "prix": 49,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2016",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "3 GO",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "MediaTek Helio P10 MT6755 – Octa-core 2,0 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "4,7 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/h9tg-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/h9tg-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-12T14:01:05.443Z"
+    },
+    {
+      "code": "A3V7",
+      "titre": "Home Cinéma",
+      "categorie": "Son et audio",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Home cinéma Blu-ray LG HB754CB 3.1 – 700 W\nEnsemble home cinéma LG avec lecteur Blu-ray/DVD intégré et système audio 3.1 d’une puissance totale de 700 W RMS.\nIl comprend 2 enceintes avant, une enceinte centrale et un caisson de basses pour profiter d’un son puissant pour les films, la télévision ou la musique.\nConnectique : 2 entrées HDMI, 1 sortie HDMI, entrée audio optique, entrée numérique coaxiale, entrée audio RCA, USB, Ethernet et connexion pour appareil audio portable.\nCompatible Blu-ray, DVD, CD, MP3, WMA, DivX et JPEG. Décodage Dolby Digital Plus, Dolby TrueHD et DTS-HD. LG\nTélécommande non fournie. Les fonctions principales et la sélection des sources restent accessibles depuis les commandes en façade. Télécommande compatible disponible séparément (référence LG AKB69491502 ou équivalent).\nAppareil d’occasion présentant de légères traces d’usage.",
+      "etat": "B",
+      "prix": 59,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "2 enceintes avant sur pied, 1 enceinte centrale, 1 caisson de basses, câbles d’enceintes et câble d’alimentation. Télécommande non fournie.",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Mise sous tension OK. Appareil fonctionnel. Télécommande d’origine absente. Commandes principales accessibles en façade. Traces d’usage normales liées à l’âge.",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/a3v7-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/a3v7-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/a3v7-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-29T07:23:16.725Z"
+    },
+    {
+      "code": "PM7Y",
+      "titre": "Gigabyte GA-H87M-HD3",
+      "categorie": "Unité centrale",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Gigabyte",
+      "modele": "GA-H87M-HD3",
+      "description": "Excellente tour pour naviguer sur internet et travailler des documents. \nÉquipée d’un lecteur graveur CD/DVD, elle est vive et réactive avec 8GB de ram et 250GB de SSD",
+      "etat": "B",
+      "prix": 139,
+      "caracteristiques": [
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel G3220 2 coeurs@3Ghz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "250",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "SSD",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Non",
+          "unite": null
+        },
+        {
+          "libelle": "Format",
+          "valeur": "Tour",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/pm7y-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/pm7y-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/pm7y-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-18T08:13:44.948Z"
+    },
+    {
+      "code": "EMVH",
+      "titre": "Fujitsu ESPRIMO D556/2/E85+",
+      "categorie": "Unité centrale",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Fujitsu",
+      "modele": "ESPRIMO D556/2/E85+",
+      "description": "Unité centrale pour bureautique.\nWindows 11 pro 25H2 \n\nRessources est une association engagée dans le développement du réemploi solidaire dans les Landes. À travers ses actions de collecte, de reconditionnement, de sensibilisation et de mobilisation territoriale, elle agit pour donner une seconde vie aux équipements informatiques et aux végétaux tout en favorisant une économie plus locale, circulaire et solidaire.",
+      "etat": "B",
+      "prix": 129,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2016",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Câble d’alimentation si tu le fournis",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i7-6700 3,40 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Format compact",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "500",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Format",
+          "valeur": "Format compact",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/emvh-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/emvh-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/emvh-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/emvh-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-04T09:59:49.010Z"
+    },
+    {
+      "code": "VHNA",
+      "titre": "HP ProDesk 400 G2 MT",
+      "categorie": "Unité centrale",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "HP",
+      "modele": "ProDesk 400 G2 MT",
+      "description": "Unité centrale pour bureautique basique \nWindows 11 pro 25H2.\n\n\nRessources est une association engagée dans le développement du réemploi solidaire dans les Landes. À travers ses actions de collecte, de reconditionnement, de sensibilisation et de mobilisation territoriale, elle agit pour donner une seconde vie aux équipements informatiques et aux végétaux tout en favorisant une économie plus locale, circulaire et solidaire.",
+      "etat": "B",
+      "prix": 69,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2014",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Câble d’alimentation",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Pentium G3240 3,10 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "500",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Format",
+          "valeur": "Mini-tour",
+          "unite": null
+        },
+        {
+          "libelle": "Carte graphique dédiée",
+          "valeur": "Intel HD Graphics",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/vhna-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vhna-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-04T09:53:54.493Z"
+    },
+    {
+      "code": "V6QX",
+      "titre": "Terra FR1009485",
+      "categorie": "Unité centrale",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Terra",
+      "modele": "FR1009485",
+      "description": "Unité centrale pour bureautique et multimédia\nOrdinateur plutôt vif. \nTerra est une marque allemande est d'en fait ressentir. Durable et robuste.\nLecteur graveur fonctionnel.\n\nRessources est une association engagée dans le développement du réemploi solidaire dans les Landes. À travers ses actions de collecte, de reconditionnement, de sensibilisation et de mobilisation territoriale, elle agit pour donner une seconde vie aux équipements informatiques et aux végétaux tout en favorisant une économie plus locale, circulaire et solidaire.",
+      "etat": "B",
+      "prix": 79,
+      "caracteristiques": [
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i3-6100 3,70 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "640",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Format",
+          "valeur": "Mini-tour",
+          "unite": null
+        },
+        {
+          "libelle": "Carte graphique dédiée",
+          "valeur": "NVIDIA GeForce GT 705",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/v6qx-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/v6qx-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/v6qx-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-04T09:45:46.507Z"
+    },
+    {
+      "code": "VC9A",
+      "titre": "HP Pavilion 500-465nf",
+      "categorie": "Unité centrale",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "HP",
+      "modele": "Pavilion 500-465nf",
+      "description": "Unité centrale pour bureautique et multimédia.\nCapteur wifi 4 intégré\nInstallé avec Windows 11 Famille vers 25H2.\n",
+      "etat": "B",
+      "prix": 99,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Câble d'alimentation ",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel Core i5-4460S 2,90 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "400",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Format",
+          "valeur": "Tour",
+          "unite": null
+        },
+        {
+          "libelle": "Carte graphique dédiée",
+          "valeur": "NVIDIA GeForce GT 720 (2 Go)",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/vc9a-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vc9a-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/vc9a-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-04T09:37:23.623Z"
+    },
+    {
+      "code": "6EFG",
+      "titre": "Apple Apple iPad 4 – A1458",
+      "categorie": "Tablette",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Apple",
+      "modele": "Apple iPad 4 – A1458",
+      "description": "Apple iPad 4e génération (modèle A1458) Wi-Fi, en bon état général et entièrement fonctionnel. Quelques traces d’usage sont visibles sur la coque, sans incidence sur son fonctionnement. Vendu avec son chargeur et une housse de transport. Appareil réinitialisé et prêt à être configuré.",
+      "etat": "B",
+      "prix": 50,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2013",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Housse de transport et chargeur ",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "iPad 4e génération – modèle A1458 – Wi-Fi – connecteur Lightning",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "32",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "iOS",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "A1458",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "9,7 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/6efg-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6efg-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-08-31T21:02:18.439Z"
+    },
+    {
+      "code": "TQ74",
+      "titre": "TP-Link Wi-Fi CPL TP-Link TL-WPA4220 AV600",
+      "categorie": "CPL",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "TP-Link",
+      "modele": "Wi-Fi CPL TP-Link TL-WPA4220 AV600",
+      "description": "Répéteur Wi-Fi CPL TP-Link TL-WPA4220 AV600, très bon état dans son emballage. Permet d’étendre la couverture Wi-Fi d’un logement en utilisant le réseau électrique. Débit CPL jusqu’à 600 Mb/s et Wi-Fi jusqu’à 300 Mb/s. Dispose de 2 ports Ethernet pour connecter également des appareils en filaire. Compatible avec les adaptateurs CPL HomePlug AV/AV2.",
+      "etat": "A",
+      "prix": 25,
+      "caracteristiques": [],
+      "photos": [
+        {
+          "src": "/vitrine/tq74-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/tq74-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/tq74-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/tq74-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-08-26T21:44:21.013Z"
+    },
+    {
+      "code": "WVDD",
+      "titre": "TP-Link  TP-Link Wi-Fi CPL TP-Link TL-WPA4220 AV600",
+      "categorie": "CPL",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "TP-Link ",
+      "modele": "TP-Link Wi-Fi CPL TP-Link TL-WPA4220 AV600",
+      "description": "Répéteur Wi-Fi CPL TP-Link TL-WPA4220 AV600, très bon état dans son emballage. Permet d’étendre la couverture Wi-Fi d’un logement en utilisant le réseau électrique. Débit CPL jusqu’à 600 Mb/s et Wi-Fi jusqu’à 300 Mb/s. Dispose de 2 ports Ethernet pour connecter également des appareils en filaire. Compatible avec les adaptateurs CPL HomePlug AV/AV2.",
+      "etat": "B",
+      "prix": 25,
+      "caracteristiques": [],
+      "photos": [
+        {
+          "src": "/vitrine/wvdd-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wvdd-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wvdd-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/wvdd-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-08-26T20:56:12.566Z"
+    },
+    {
+      "code": "K696",
+      "titre": "En D185W1-8E",
+      "categorie": "Écran plat",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "En",
+      "modele": "D185W1-8E",
+      "description": "Écran PC V7 de 18,5 pouces, testé et fonctionnel. Résolution HD 1366 × 768 au format 16:9. Connexion VGA, adaptée à un ordinateur de bureau ou à un poste bureautique disposant d’une sortie VGA. Bon état général avec traces normales d’utilisation.\nFourni avec son adaptateur secteur et câble VGA.",
+      "etat": "B",
+      "prix": 20,
+      "caracteristiques": [],
+      "photos": [
+        {
+          "src": "/vitrine/k696-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k696-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/k696-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-08-25T22:35:42.506Z"
+    },
+    {
+      "code": "T77A",
+      "titre": "Seagate FreeAgent Desk",
+      "categorie": "Disque externe",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "Seagate",
+      "modele": "FreeAgent Desk",
+      "description": "Disque dur externe d’occasion, contrôlé, entièrement effacé et prêt à l’emploi. Bon état général, le boitier est légèrement jaunis par le temps. Fourni avec son câble. Idéal pour le stockage et la sauvegarde de fichiers, photos ou documents.",
+      "etat": "B",
+      "prix": 30,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2009",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "cable ",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "1000",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Format",
+          "valeur": "3,5 pouces",
+          "unite": null
+        },
+        {
+          "libelle": "Interface",
+          "valeur": "USB",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/t77a-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/t77a-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-08-25T22:07:28.416Z"
+    }
+  ],
+  "vendus": [
+    {
+      "code": "EXQE",
+      "titre": "Ordinateur portable",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Bonne configuration pour faire de la bureautique et du multimedia",
+      "etat": "B",
+      "prix": 200,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel core i5",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "12",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "500",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "17.3",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Bonne",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/exqe-1.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-04T08:40:54.955Z",
+      "vendu": true,
+      "vendu_le": "2026-10-04T08:40:55.049Z",
+      "donne": true
+    },
+    {
+      "code": "RRQR",
+      "titre": "Ordinateur portable",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Ordinateur portable pour bureautique et internet, batterie neuve.",
+      "etat": "B",
+      "prix": 120,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur ",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "AMDA6",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Batterie Neuve",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "1000",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "15.6",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Neuve",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/rrqr-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/rrqr-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/rrqr-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-04T08:40:11.930Z",
+      "vendu": true,
+      "vendu_le": "2026-10-04T08:40:12.023Z"
+    },
+    {
+      "code": "3WTK",
+      "titre": "Ordinateur portable",
+      "categorie": "Ordinateur portable",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Bonne configuration pour bureautique et surf internet",
+      "etat": "B",
+      "prix": 100,
+      "caracteristiques": [
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "AMD athlon",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "8",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Capacité de stockage",
+          "valeur": "1000",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Type de stockage",
+          "valeur": "Disque dur",
+          "unite": null
+        },
+        {
+          "libelle": "Système installé",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur / alimentation fourni",
+          "valeur": "Oui",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'écran",
+          "valeur": "15.6",
+          "unite": "pouces"
+        },
+        {
+          "libelle": "État de la batterie",
+          "valeur": "Bonne",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/3wtk-1.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-10-04T08:37:59.393Z",
+      "vendu": true,
+      "vendu_le": "2026-10-04T08:37:59.495Z"
+    },
+    {
+      "code": "VA7V",
+      "titre": "Station accueil",
+      "categorie": "Périphérique",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Station d’accueil universelle HP USB-C permettant de transformer un ordinateur portable compatible USB-C en véritable poste de travail.\nElle permet de connecter simultanément deux écrans DisplayPort, un réseau Ethernet Gigabit ainsi que plusieurs périphériques USB et audio avec une seule connexion au PC.\nElle prend en charge jusqu’à deux écrans 4K à 60 Hz ou un écran 5K à 60 Hz et peut assurer jusqu’à 60 W de recharge du PC compatible via USB-C.\nConnectique : 2 DisplayPort, Ethernet RJ45 Gigabit, 4 ports USB-A, 1 port USB-C et prise audio jack 3,5 mm.",
+      "etat": "B",
+      "prix": 30,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2019",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur hp 90w",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "La station fonctionne avec une alimentation secteur 90 W et peut fournir jusqu’à environ 60 W de recharge au PC via USB-C, lorsque l'ordinateur est compatible avec la recharge USB-C Power Delivery.",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/va7v-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/va7v-2.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-25T09:24:56.973Z",
+      "vendu": true,
+      "vendu_le": "2026-09-25T09:24:57.067Z",
+      "donne": true
+    },
+    {
+      "code": "6WPY",
+      "titre": "Tablette",
+      "categorie": "Tablette",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": null,
+      "modele": null,
+      "description": "Appareil dans son jus utilisation pro, écran fissuré  mais fonctionnel 100%, batterie en état moyen, performances du pc professionnel et récent 2022.\nPc nomade puissant.\n\nVendu avec son étui  de protection",
+      "etat": "C",
+      "prix": 200,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2022",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "Chargeur usb-c",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "Écran cassé coin superieur gauche",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "500",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Windows 11",
+          "unite": null
+        },
+        {
+          "libelle": "Santé de la batterie",
+          "valeur": "70",
+          "unite": "%"
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "16gb",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "Intel",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "13'",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/6wpy-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6wpy-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/6wpy-3.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-25T09:08:16.087Z",
+      "vendu": true,
+      "vendu_le": "2026-09-25T09:08:16.180Z",
+      "donne": true
+    },
+    {
+      "code": "7DM4",
+      "titre": "DORO 7080 - DFC 0310",
+      "categorie": "Téléphone simple",
+      "famille": {
+        "cle": "informatique",
+        "libelle": "Informatique"
+      },
+      "marque": "DORO",
+      "modele": "7080 - DFC 0310",
+      "description": "Doro 7080 4G à clapet, testé et fonctionnel. Téléphone simple d’utilisation avec grandes touches, écran lisible et bouton d’assistance. Idéal pour les appels et SMS. Bon état général avec quelques traces normales d’utilisation. Vendu avec son chargeur, son socle de charge et sa boîte d’origine.",
+      "etat": "B",
+      "prix": 35,
+      "caracteristiques": [
+        {
+          "libelle": "Année de fabrication",
+          "valeur": "2020",
+          "unite": null
+        },
+        {
+          "libelle": "Accessoires fournis",
+          "valeur": "kit main libre + boite d'origine",
+          "unite": null
+        },
+        {
+          "libelle": "Commentaire",
+          "valeur": "4G - Li-ion 1 350 mAh",
+          "unite": null
+        },
+        {
+          "libelle": "Capacité",
+          "valeur": "4",
+          "unite": "Go"
+        },
+        {
+          "libelle": "Système",
+          "valeur": "Android",
+          "unite": null
+        },
+        {
+          "libelle": "Écran fissuré",
+          "valeur": "false",
+          "unite": null
+        },
+        {
+          "libelle": "Chargeur fourni",
+          "valeur": "true",
+          "unite": null
+        },
+        {
+          "libelle": "Mémoire vive",
+          "valeur": "512 MO",
+          "unite": null
+        },
+        {
+          "libelle": "Processeur",
+          "valeur": "MediaTek MT6731 – Quad Core 1,1 GHz",
+          "unite": null
+        },
+        {
+          "libelle": "Taille de l'ecran",
+          "valeur": "2,8 pouces",
+          "unite": null
+        }
+      ],
+      "photos": [
+        {
+          "src": "/vitrine/7dm4-1.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/7dm4-2.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/7dm4-3.jpg",
+          "legende": null
+        },
+        {
+          "src": "/vitrine/7dm4-4.jpg",
+          "legende": null
+        }
+      ],
+      "maj_le": "2026-09-11T16:13:15.167Z",
+      "vendu": true,
+      "vendu_le": "2026-09-11T16:13:15.268Z"
+    }
+  ]
 }

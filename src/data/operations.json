@@ -1,4 +1,16 @@
 {
-  "maj": null,
-  "operations": []
+  "maj": "2026-10-29T19:56:46.503Z",
+  "operations": [
+    {
+      "nom": "Challenge Territorial 1/2 Tonnes",
+      "type": null,
+      "date_debut": "2026-09-01T00:00:00.000Z",
+      "date_fin": "2026-10-03T00:00:00.000Z",
+      "poids_kg": 2013.772,
+      "poids_mesure_kg": 2013.772,
+      "poids_estime_kg": 0,
+      "collectes": 27,
+      "derniere_collecte": "2026-10-02T00:00:00.000Z"
+    }
+  ]
 }

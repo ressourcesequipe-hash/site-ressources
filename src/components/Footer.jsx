@@ -223,6 +223,7 @@ export default function Footer({ newsletter = true }) {
             <Link to="/mentions-legales/" className="text-[11px] text-white/30 hover:text-white/60 transition-colors">Mentions légales</Link>
             <Link to="/confidentialite/" className="text-[11px] text-white/30 hover:text-white/60 transition-colors">Confidentialité</Link>
             <a href="/sitemap.xml" className="text-[11px] text-white/30 hover:text-white/60 transition-colors">Plan du site</a>
+            <a href="https://atelierbetsaleel.fr/" target="_blank" rel="noopener" className="text-[11px] text-white/30 hover:text-white/60 transition-colors">Site développé par l'Atelier Betsaleel</a>
           </div>
         </div>
       </div>
