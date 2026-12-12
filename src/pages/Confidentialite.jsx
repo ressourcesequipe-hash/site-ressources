@@ -52,6 +52,7 @@ export default function Confidentialite() {
                 <li>Les formulaires partenaires — point de collecte et filière végétale (structure, nom du contact, email, téléphone, commune)</li>
                 <li>Le formulaire d'inscription à l'événement de lancement (prénom, nom, email, commune, message)</li>
                 <li>Le formulaire d'inscription à la newsletter (email)</li>
+                <li>Le formulaire d'avis (situation, note, avis, date ; prénom, commune, email et référence de l'appareil si vous les indiquez)</li>
               </ul>
               <p className="mt-3">
                 Nous ne déposons aucun cookie publicitaire et ne traitons aucune donnée
@@ -97,6 +98,11 @@ export default function Confidentialite() {
                       <td className="p-3">Email (et nom si vous l'avez indiqué)</td>
                       <td className="p-3">Envoi de la newsletter de l'association</td>
                       <td className="p-3">Jusqu'à votre désabonnement</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3">Avis ; prénom, commune, email et référence si vous les avez indiqués</td>
+                      <td className="p-3">Améliorer notre accueil et, avec votre accord, publier l'avis avec votre prénom et votre commune. L'email et la référence ne sont jamais publiés.</td>
+                      <td className="p-3">3 ans, ou jusqu'à votre demande de retrait</td>
                     </tr>
                     <tr>
                       <td className="p-3">Statistiques de fréquentation anonymes</td>
@@ -294,7 +300,7 @@ export default function Confidentialite() {
             </div>
 
             <p className="text-terre/40 text-xs border-t border-beige pt-6">
-              Dernière mise à jour : juin 2026
+              Dernière mise à jour : décembre 2026
             </p>
 
           </div>

@@ -62,6 +62,11 @@ export default function BandeauConsentement() {
   // identifiés et n'ont pas à répondre à une question posée aux visiteurs.
   if (pathname === '/admin' || pathname.startsWith('/admin/')) return null
 
+  // Page ouverte depuis le QR code : sur un téléphone, le bandeau recouvrait
+  // tout le formulaire. La question n'est pas posée ici, donc rien n'est
+  // mesuré par Google ; elle le sera sur la page suivante.
+  if (/^\/avis\/?$/.test(pathname)) return null
+
   return (
     <div
       role="dialog"

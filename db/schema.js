@@ -753,3 +753,41 @@ export const demandeVerrou = pgTable('demande_verrous', {
   verrouilleLe: timestamp('verrouille_le').notNull().defaultNow(),
   expireLe: timestamp('expire_le').notNull(),
 })
+
+// ── Avis (acheteurs, bénéficiaires, donateurs, participants) ─────────────
+//
+// Table à part, et non une rubrique de `demandes` : un avis se publie, une
+// demande se traite. Le texte d'un avis ne se modifie jamais, ni par l'écran
+// ni par l'API : le corriger reviendrait à faire dire autre chose à quelqu'un.
+
+export const avis = pgTable('avis', {
+  id: serial('id').primaryKey(),
+  // acheteur | beneficiaire | donateur | atelier | autre
+  profil: text('profil').notNull(),
+  note: integer('note').notNull(),
+  message: text('message').notNull(),
+  // Mois de l'achat, du don ou de l'atelier (AAAA-MM) : l'article D. 111-17
+  // du Code de la consommation demande de l'afficher avec l'avis.
+  moisExperience: text('mois_experience'),
+
+  prenom: text('prenom'),
+  commune: text('commune'),
+  // Jamais publiés : ils servent à retrouver l'appareil et à répondre.
+  email: text('email'),
+  reference: text('reference'),
+
+  // Accord de l'auteur pour la publication. Sans lui, l'avis reste interne.
+  publiable: boolean('publiable').notNull().default(false),
+
+  // a_lire | publie | refuse | lu | spam
+  statut: text('statut').notNull().default('a_lire'),
+  motifRefus: text('motif_refus'),
+  reponse: text('reponse'),
+  publieLe: timestamp('publie_le'),
+  traiteParId: text('traite_par_id').references(() => user.id),
+
+  empreinteIp: text('empreinte_ip'),
+  scoreSpam: integer('score_spam'),
+  creeLe: timestamp('cree_le').notNull().defaultNow(),
+  majLe: timestamp('maj_le').notNull().defaultNow(),
+})

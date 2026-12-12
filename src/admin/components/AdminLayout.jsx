@@ -68,6 +68,7 @@ export default function AdminLayout({ titre, children }) {
 
           <EtiquetteSection>Demandes</EtiquetteSection>
           <LienActif to="/admin/demandes" label="Boîte de demandes" />
+          <LienActif to="/admin/avis" label="Avis" />
 
           <EtiquetteSection>Administration</EtiquetteSection>
           <LienActif to="/admin/mot-de-passe" label="Mon mot de passe" />

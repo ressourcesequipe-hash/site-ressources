@@ -24,10 +24,12 @@
 // réactif à l'ouverture d'une fiche, sans quoi une demande resterait bloquée
 // jusqu'au lendemain.
 
-import { resoudreSiTermine, lireEtatDeploiement } from '../../lib/deploiement.js'
+import { demanderDeploiement, resoudreSiTermine, lireEtatDeploiement } from '../../lib/deploiement.js'
+import { messageSansDonnees } from '../../lib/demandes.js'
 import { rafraichirEnvoisOrphelins } from '../../lib/envoi-reponse.js'
+import { limiteConservation } from '../../lib/avis.js'
 import { db } from '../../lib/db.js'
-import { demandeVerrou } from '../../db/schema.js'
+import { avis, demandeVerrou } from '../../db/schema.js'
 import { lt } from 'drizzle-orm'
 
 export default async function handler(req, res) {
@@ -70,6 +72,19 @@ export default async function handler(req, res) {
   } catch (e) {
     console.error('[cron] nettoyage des verrous expirés :', e)
     resultats.verrousExpires = { erreur: e.message }
+  }
+
+  // Durée de conservation annoncée aux auteurs (lib/avis.js).
+  try {
+    const perimes = await db
+      .delete(avis)
+      .where(lt(avis.creeLe, limiteConservation()))
+      .returning({ statut: avis.statut })
+    resultats.avisPerimes = perimes.length
+    if (perimes.some((a) => a.statut === 'publie')) await demanderDeploiement()
+  } catch (e) {
+    console.error('[cron] avis arrivés au terme de leur conservation :', messageSansDonnees(e))
+    resultats.avisPerimes = { erreur: true }
   }
 
   const { etat } = await lireEtatDeploiement()

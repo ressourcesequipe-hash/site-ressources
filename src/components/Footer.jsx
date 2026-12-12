@@ -34,6 +34,7 @@ const SILOS = [
       { to: '/association/actualites/', label: 'Actualités' },
       { to: '/association/nous-rejoindre/', label: 'Nous rejoindre' },
       { to: '/association/presse/', label: 'Espace presse' },
+      { to: '/avis/', label: 'Donner votre avis' },
     ],
   },
   {

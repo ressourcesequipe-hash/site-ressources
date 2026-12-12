@@ -53,6 +53,7 @@ const STATIC_ROUTES = [
   '/soutenir/mecene/',
   '/soutenir/don/',
   '/contact/',
+  '/avis/',
   '/mentions-legales/',
   '/confidentialite/',
 ]
@@ -65,7 +66,7 @@ const STATIC_ROUTES = [
    spécification llms.txt donne un sens, celui de contenu qu'un modèle peut
    ignorer s'il manque de place. */
 const SECTIONS_LLMS = [
-  { titre: 'Pages principales', routes: ['/', '/defi-collecte/', '/evenement-lancement-03-octobre-2026/', '/materiel-disponible/', '/contact/'] },
+  { titre: 'Pages principales', routes: ['/', '/defi-collecte/', '/evenement-lancement-03-octobre-2026/', '/materiel-disponible/', '/avis/', '/contact/'] },
   { titre: 'Recyclerie informatique', prefixe: '/recyclerie-informatique/' },
   { titre: 'Recyclerie végétale', prefixe: '/recyclerie-vegetale/' },
   { titre: 'Ateliers', prefixe: '/ateliers/' },

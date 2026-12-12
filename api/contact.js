@@ -1,4 +1,5 @@
 import { FORMULAIRES, SOURCES, listesDe } from '../lib/brevo.js'
+import { LIBELLES_PROFIL, validerAvis } from '../lib/avis.js'
 
 const BREVO_API_KEY = process.env.BREVO_API_KEY
 const DEST_EMAIL = 'contact@ressourcesrecyclerie.fr'
@@ -217,6 +218,55 @@ async function upsertContact(type, data) {
   }
 }
 
+// Un avis suit l'ordre inverse des autres formulaires : il est d'abord
+// enregistré, parce que c'est depuis le back-office qu'il se publie, puis
+// l'équipe est prévenue. Il n'entre ni dans Brevo, ni dans la boîte de
+// demandes. Le visiteur ne voit une erreur que si les deux ont échoué.
+async function recevoirAvis(data, req, res) {
+  const { ok, erreurs, valeurs } = validerAvis(data)
+  if (!ok) return res.status(400).json({ error: erreurs[0], erreurs })
+
+  let statut = null
+  if (process.env.DATABASE_URL) {
+    try {
+      const { enregistrerAvis } = await import('../lib/enregistrer-avis.js')
+      ;({ statut } = await enregistrerAvis(valeurs, { piegeRempli: Boolean(data.piege) }, req))
+    } catch (e) {
+      const { messageSansDonnees } = await import('../lib/demandes.js')
+      console.error('Avis non enregistré :', messageSansDonnees(e))
+    }
+  }
+
+  let notifie = false
+  if (BREVO_API_KEY && statut !== 'spam') {
+    try {
+      const r = await brevo('/smtp/email', {
+        sender: SENDER,
+        to: [{ email: DEST_EMAIL, name: 'Équipe Ressources' }],
+        replyTo: valeurs.email ? { email: valeurs.email } : undefined,
+        subject: `⭐ Nouvel avis (${valeurs.note}/5) - Ressources`,
+        htmlContent: row('Nouvel avis', [
+          ['Note', `${valeurs.note} / 5`], ['Profil', LIBELLES_PROFIL[valeurs.profil]],
+          ['Avis', valeurs.message], ['Prénom', valeurs.prenom || '-'],
+          ['Commune', valeurs.commune || '-'], ['Email', valeurs.email || '-'],
+          ['Référence', valeurs.reference || '-'],
+          ['Publication', valeurs.publiable ? 'Acceptée' : 'Non : avis privé'],
+          ['À relire sur', statut
+            ? 'https://www.ressourcesrecyclerie.fr/admin/avis'
+            : "Non enregistré dans le back-office : conservez cet email"],
+        ]),
+      })
+      notifie = r.ok
+      if (!r.ok) console.error('Brevo avis HTTP', r.status)
+    } catch (e) {
+      console.error('Notification avis :', e.message)
+    }
+  }
+
+  if (!statut && !notifie) return res.status(500).json({ error: 'Erreur serveur' })
+  return res.status(200).json({ ok: true })
+}
+
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*')
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS')
@@ -224,11 +274,6 @@ export default async function handler(req, res) {
 
   if (req.method === 'OPTIONS') return res.status(200).end()
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' })
-
-  if (!BREVO_API_KEY) {
-    console.error('BREVO_API_KEY manquante')
-    return res.status(500).json({ error: 'Configuration manquante' })
-  }
 
   let body
   try {
@@ -240,6 +285,13 @@ export default async function handler(req, res) {
 
   const { type, ...data } = body
   console.log('Formulaire reçu:', type, Object.keys(data))
+
+  if (type === 'avis') return recevoirAvis(data, req, res)
+
+  if (!BREVO_API_KEY) {
+    console.error('BREVO_API_KEY manquante')
+    return res.status(500).json({ error: 'Configuration manquante' })
+  }
 
   const tpl = templates[type]
   if (!tpl) return res.status(400).json({ error: 'Type inconnu: ' + type })

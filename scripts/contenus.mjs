@@ -57,7 +57,7 @@ function conserverExistant(raison) {
     fs.writeFileSync(
       CIBLE,
       JSON.stringify(
-        { maj: null, actualites: [], campagnes: [], organisations: { confirmes: [], cooperations: [] }, pointsCollecte: [], pages: [] },
+        { maj: null, actualites: [], campagnes: [], organisations: { confirmes: [], cooperations: [] }, pointsCollecte: [], pages: [], avis: [] },
         null,
         2
       ) + '\n'
@@ -156,6 +156,22 @@ try {
   console.warn(`[contenus] Pages non exportées (${bref}).`)
 }
 
+// Avis publiés, du plus récent au plus ancien. Zéro avis est un état normal
+// (le dernier a pu être retiré) ; en cas d'erreur seulement, on garde ceux du
+// fichier précédent.
+let avisPublies = []
+try {
+  const { avis } = await import('../db/schema.js')
+  const { versAvisPublic } = await import('../lib/avis.js')
+  avisPublies = (await db.select().from(avis).where(eq(avis.statut, 'publie')).orderBy(desc(avis.publieLe)))
+    .filter((a) => a.publiable)
+    .map(versAvisPublic)
+} catch (e) {
+  const bref = String(e.message || e).split(/\bparams:/)[0].split('\n')[0].slice(0, 160)
+  console.warn(`[contenus] Avis non exportés (${bref}).`)
+  try { avisPublies = JSON.parse(fs.readFileSync(CIBLE, 'utf-8')).avis ?? [] } catch { /* premier export */ }
+}
+
 let actualites = []
 let organisations = []
 let campagnes = []
@@ -217,6 +233,7 @@ const sortie = {
   })),
   pointsCollecte: pointsCollecte.map(versPointPublic),
   pages,
+  avis: avisPublies,
   organisations: {
     confirmes: organisations
       .filter((o) => STATUTS_FORMALISES.includes(o.statutPartenariat))
@@ -233,5 +250,5 @@ console.log(
     `${sortie.organisations.confirmes.length} partenaire(s) confirmé(s), ` +
     `${sortie.organisations.cooperations.length} coopération(s) en cours, ` +
     `${sortie.campagnes.length} campagne(s) active(s), ` +
-    `${sortie.pointsCollecte.length} point(s) de collecte, ${sortie.pages.length} page(s).`
+    `${sortie.pointsCollecte.length} point(s) de collecte, ${sortie.pages.length} page(s), ${sortie.avis.length} avis.`
 )

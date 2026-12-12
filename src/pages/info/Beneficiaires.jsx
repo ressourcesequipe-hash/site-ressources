@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Layout from '../../components/Layout'
 import SEO from '../../components/SEO'
+import BlocAvis from '../../components/BlocAvis'
 import { IconFamille, IconEcole, IconPartenaires, IconBriefcase, IconMaison, IconSenior } from '../../components/Icons'
 import { FINANCEMENT_PAR_LA_VENTE, VOIES_REMISE_CIRCULATION } from '../../data/redistribution'
 
@@ -205,6 +206,11 @@ export default function Beneficiaires() {
           </Link>
         </div>
       </section>
+
+      <BlocAvis
+        profils={['beneficiaire', 'acheteur']}
+        invite="Vous avez reçu ou acheté un appareil ? Dites-nous s’il vous rend service. Vous pouvez rester anonyme, ou n’écrire qu’à l’équipe."
+      />
     </Layout>
   )
 }

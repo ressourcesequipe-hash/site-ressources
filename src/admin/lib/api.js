@@ -24,7 +24,7 @@ const MODULES_REGROUPES = [
 
 // Les modules de réglage suivent le même principe que les contenus, avec
 // leur propre routeur : une seule fonction serverless pour plusieurs écrans.
-const MODULES_REGLAGES = ['campagnes']
+const MODULES_REGLAGES = ['campagnes', 'avis']
 
 function versUrl(chemin) {
   const [base, requete] = chemin.replace(/^\//, '').split('?')

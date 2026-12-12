@@ -20,6 +20,7 @@ import CategoriesAteliers from './pages/CategoriesAteliers'
 import Pages from './pages/Pages'
 import PageEdition from './pages/PageEdition'
 import Demandes from './pages/Demandes'
+import Avis from './pages/Avis'
 import Utilisateurs from './pages/Utilisateurs'
 import Mediatheque from './pages/Mediatheque'
 import Campagnes from './pages/Campagnes'
@@ -120,6 +121,10 @@ export default function AdminRoutes() {
 
         <Route element={<ProtectedRoute titre="Boîte de demandes" />}>
           <Route path="demandes" element={<Demandes />} />
+        </Route>
+
+        <Route element={<ProtectedRoute titre="Avis" />}>
+          <Route path="avis" element={<Avis />} />
         </Route>
 
         <Route element={<ProtectedRoute titre="Demande" />}>

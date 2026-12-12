@@ -5,6 +5,7 @@ import SEO from '../components/SEO'
 import NewsletterForm from '../components/NewsletterForm'
 import BandeauTempsForts from '../components/BandeauTempsForts'
 import EnRayon from '../components/EnRayon'
+import BlocAvis from '../components/BlocAvis'
 import { useReveal } from '../hooks/useReveal'
 import { PARTENAIRES_CONFIRMES, PAYS_ZONE_ACTION, logoPartenaire } from '../data/partenaires'
 import { DEFI } from '../data/defiCollecte'
@@ -743,6 +744,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ══════════════ AVIS ══════════════ */}
+      <BlocAvis />
 
       {/* ══════════════ CTA DON ══════════════ */}
       <section className="relative overflow-hidden py-16 md:py-20"

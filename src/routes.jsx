@@ -37,6 +37,7 @@ import Don from './pages/soutenir/Don'
 import Boutique from './pages/Boutique'
 import BoutiqueProduit from './pages/BoutiqueProduit'
 import Contact from './pages/Contact'
+import Avis from './pages/Avis'
 import MentionsLegales from './pages/MentionsLegales'
 import Confidentialite from './pages/Confidentialite'
 import PageCms from './pages/PageCms'
@@ -158,6 +159,7 @@ export default function AppRoutes() {
         <Route path="/soutenir/mecene/" element={<Mecene />} />
         <Route path="/soutenir/don/" element={<Don />} />
         <Route path="/contact/" element={<Contact />} />
+        <Route path="/avis/" element={<Avis />} />
         <Route path="/mentions-legales/" element={<MentionsLegales />} />
         <Route path="/confidentialite/" element={<Confidentialite />} />
         {/* Pages créées dans le back-office. Les routes écrites ci-dessus

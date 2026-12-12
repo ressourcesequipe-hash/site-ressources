@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useState } from 'react'
 import Layout from '../components/Layout'
 import SEO from '../components/SEO'
+import BlocAvis from '../components/BlocAvis'
 import CarteProduit from '../components/CarteProduit'
 import vitrine from '../data/vitrine.json'
 
@@ -368,6 +369,12 @@ export default function Boutique() {
           </div>
         </div>
       </section>
+
+      <BlocAvis
+        profils={['acheteur']}
+        lien="/avis/?p=acheteur"
+        invite="Vous avez acheté un appareil chez nous ? Dites-nous comment cela s’est passé. Une minute suffit, sans créer de compte."
+      />
     </Layout>
   )
 }
