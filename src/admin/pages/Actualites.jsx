@@ -172,7 +172,9 @@ export default function Actualites() {
                 <div className="text-[12px] text-terre/55 truncate">
                   {libelleCategorie(a.categorie)}
                   {a.auteurNom ? ` · ${a.auteurNom}` : ''}
-                  {` · modifié le ${dateCourte(a.majLe)}`}
+                  {a.statut === 'programme' && a.datePublication
+                    ? ` · paraîtra le ${dateCourte(a.datePublication)}`
+                    : ` · modifié le ${dateCourte(a.majLe)}`}
                 </div>
               </div>
 

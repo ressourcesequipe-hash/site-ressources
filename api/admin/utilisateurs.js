@@ -11,7 +11,7 @@
 
 import { and, asc, eq, inArray, ne, sql } from 'drizzle-orm'
 import { randomBytes } from 'node:crypto'
-import { auth } from '../../lib/auth.js'
+import { auth, suiviEnvoi } from '../../lib/auth.js'
 import { fromNodeHeaders } from 'better-auth/node'
 import { db } from '../../lib/db.js'
 import { rubriquePermission, session, user } from '../../db/schema.js'
@@ -129,9 +129,11 @@ async function creer(req, res, acteur) {
 // sans détour : sans email, la personne n'a aucun moyen d'entrer.
 async function inviter(email) {
   try {
-    await auth.api.requestPasswordReset({
+    const suivi = { envoye: false }
+    await suiviEnvoi.run(suivi, () => auth.api.requestPasswordReset({
       body: { email, redirectTo: '/admin/definir-mot-de-passe' },
-    })
+    }))
+    if (!suivi.envoye) throw new Error("l'email n'est pas parti (détail dans le journal précédent)")
     return { envoyee: true }
   } catch (e) {
     console.error('[utilisateurs] invitation non envoyée :', messageSansDonnees(e))

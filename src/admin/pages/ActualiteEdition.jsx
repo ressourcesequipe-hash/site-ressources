@@ -6,7 +6,7 @@ import { CLE_APERCU } from './ApercuActualite'
 import { authClient } from '../lib/authClient'
 import EditeurBlocs from '../components/EditeurBlocs'
 import { BLOCS } from '../../../lib/actualites.js'
-import { Champ, classeSaisie, Message } from '../components/Formulaire'
+import { Champ, classeSaisie, dateCourte, Message } from '../components/Formulaire'
 
 // Création et modification d'une actualité — §9, §22 et §24.4.
 //
@@ -31,7 +31,7 @@ function pourFormulaire(a) {
     image: a.image || '', imageAlt: a.imageAlt || '', imageCredit: a.imageCredit || '',
     categorie: a.categorie || '', slug: a.slug || '', lienExterne: a.lienExterne || '',
     miseEnAvant: Boolean(a.miseEnAvant), surAccueil: Boolean(a.surAccueil),
-    datePublication: a.datePublication ? new Date(a.datePublication).toISOString().slice(0, 16) : '',
+    datePublication: a.datePublication ? new Date(a.datePublication).toISOString().slice(0, 10) : '',
     seo: a.seo || {},
   }
 }
@@ -57,6 +57,10 @@ export default function ActualiteEdition() {
   const [etat, setEtat] = useState({ type: 'repos' })
   const [erreursChamps, setErreursChamps] = useState({})
   const premierChamp = useRef(null)
+
+  // Un jour à venir programme l'article au lieu de le publier. Un article déjà
+  // en ligne y reste, quelle que soit la date qu'on lui donne.
+  const aProgrammer = meta.statut !== 'publie' && form.datePublication > new Date().toLocaleDateString('en-CA')
 
   const modifie = JSON.stringify(form) !== JSON.stringify(reference)
 
@@ -104,10 +108,16 @@ export default function ActualiteEdition() {
       ...(creation ? {} : { id: meta.id, version: meta.version }),
     }
 
+    // Le champ ne montre que le jour : ne pas renvoyer une date inchangée
+    // évite d'effacer l'heure enregistrée.
+    if (!creation && form.datePublication && form.datePublication === reference.datePublication) delete corps.datePublication
+
     const r = await appelerApi('/actualites', { methode: creation ? 'POST' : 'PUT', corps })
 
     if (r.erreurs) {
       setErreursChamps(Object.fromEntries(r.erreurs.map((e) => [e.champ, e.message])))
+      // Une erreur sur la date ne se verrait pas dans un volet replié.
+      if (r.erreurs.some((e) => e.champ === 'datePublication')) setAvance(true)
       return setEtat({ type: 'erreur', message: 'Quelques informations manquent avant la mise en ligne.' })
     }
     if (r.conflit) return setEtat({ type: 'conflit', message: r.erreur })
@@ -119,7 +129,9 @@ export default function ActualiteEdition() {
     setMeta({ statut: a.statut, version: a.version, id: a.id })
     setEtat({
       type: 'succes',
-      message: 'Modifications enregistrées.',
+      message: a.statut === 'programme'
+        ? `Article programmé : il paraîtra le ${dateCourte(a.datePublication)}, dans la matinée.`
+        : 'Modifications enregistrées.',
       // §5.5 : ne jamais présenter un contenu comme en ligne si la
       // reconstruction du site n'a pas pu être déclenchée.
       avertissement: r.donnees.deploiementDeclenche === false
@@ -248,8 +260,8 @@ export default function ActualiteEdition() {
                   onChange={(e) => majChamp('lienExterne', e.target.value)} className={classeSaisie(false)} />
               </Champ>
 
-              <Champ label="Date de mise en ligne" aide="À renseigner seulement pour programmer une publication future." erreur={erreursChamps.datePublication}>
-                <input type="datetime-local" value={form.datePublication} disabled={lectureSeule}
+              <Champ label="Date de mise en ligne" aide="Choisissez un jour à venir pour programmer l'article : il paraîtra ce jour-là, dans la matinée. Laissez vide pour publier maintenant." erreur={erreursChamps.datePublication}>
+                <input type="date" value={form.datePublication} disabled={lectureSeule}
                   onChange={(e) => majChamp('datePublication', e.target.value)} className={classeSaisie(erreursChamps.datePublication)} />
               </Champ>
 
@@ -291,6 +303,8 @@ export default function ActualiteEdition() {
                 ? 'Enregistrement…'
                 : meta.statut === 'publie'
                   ? 'Enregistrer les modifications'
+                  : meta.statut === 'programme'
+                    ? 'Annuler la programmation'
                   : 'Enregistrer le brouillon'}
             </button>
 
@@ -319,11 +333,11 @@ export default function ActualiteEdition() {
             {peutPublier && (
               <button
                 type="button"
-                onClick={() => enregistrer('publie')}
+                onClick={() => enregistrer(aProgrammer ? 'programme' : 'publie')}
                 disabled={etat.type === 'envoi'}
                 className="px-4 py-2.5 rounded-lg bg-ocre text-white text-[13.5px] font-semibold hover:bg-ocre-dark disabled:opacity-40"
               >
-                Publier
+                {!aProgrammer ? 'Publier' : meta.statut === 'programme' ? 'Enregistrer la programmation' : 'Programmer'}
               </button>
             )}
 

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { appelerApi } from '../lib/api'
 import { authClient } from '../lib/authClient'
 import { Message } from '../components/Formulaire'
@@ -10,9 +11,6 @@ import { cheminLisible, nombreLisible, provenanceLisible, tendance } from '../..
 // Première rubrique réelle : la fréquentation du site. Elle était jusqu'ici
 // consultable dans le seul tableau de bord Vercel, donc par les seules
 // personnes ayant un compte Vercel — c'est-à-dire une.
-//
-// Les compteurs de contenus à valider et de demandes en attente, également
-// prévus au §7, viendront à côté.
 
 export default function TableauDeBord() {
   const { data: session } = authClient.useSession()
@@ -36,6 +34,8 @@ export default function TableauDeBord() {
         Bonjour {session?.user.name} — connecté avec le rôle{' '}
         <span className="font-semibold">{session?.user.role}</span>.
       </p>
+
+      {donnees?.attente && <Attente a={donnees.attente} />}
 
       {/* Confort d'affichage seulement : l'API vérifie le droit de son côté. */}
       {['super_admin', 'coordination'].includes(session?.user.role) && (
@@ -73,6 +73,59 @@ export default function TableauDeBord() {
         {donnees?.frequentation && <Frequentation f={donnees.frequentation} />}
       </section>
     </div>
+  )
+}
+
+function Attente({ a }) {
+  if (a.erreur) {
+    return (
+      <div className="mb-8">
+        <Message type="erreur">
+          Les demandes et les avis en attente n'ont pas pu être comptés. Ouvrez leurs rubriques pour vérifier.
+        </Message>
+      </div>
+    )
+  }
+  if (!a.demandes && !a.avis) return null
+  const nouvelles = a.demandes?.nouvelles ?? 0
+
+  return (
+    <section className="mb-8">
+      <h2 className="font-serif text-lg text-terre mb-3">À traiter</h2>
+      <div className="grid sm:grid-cols-2 gap-4">
+        {a.demandes && (
+          <CarteAttente
+            to="/admin/demandes" n={a.demandes.total}
+            libelle={a.demandes.total > 1 ? 'demandes en attente' : 'demande en attente'}
+            precision={nouvelles === 0 ? 'Aucune nouvelle' : nouvelles === 1 ? 'Dont 1 nouvelle' : `Dont ${nouvelles} nouvelles`}
+          />
+        )}
+        {a.avis && (
+          <CarteAttente
+            to="/admin/avis" n={a.avis.total}
+            libelle="avis à relire"
+            precision="À publier ou refuser sous 15 jours"
+          />
+        )}
+      </div>
+    </section>
+  )
+}
+
+function CarteAttente({ to, n, libelle, precision }) {
+  return (
+    <Link
+      to={to}
+      className={`block rounded-2xl border p-5 transition-colors hover:border-ocre ${
+        n > 0 ? 'bg-ocre/10 border-ocre/40' : 'bg-white border-beige-dark'
+      }`}
+    >
+      <div className="flex items-baseline gap-2.5">
+        <span className={`font-serif text-3xl ${n > 0 ? 'text-ocre-dark' : 'text-terre/40'}`}>{nombreLisible(n)}</span>
+        <span className="text-[14px] font-semibold text-terre">{libelle}</span>
+      </div>
+      <div className="text-[12px] text-terre/55 mt-1">{n > 0 ? precision : 'Rien en attente'}</div>
+    </Link>
   )
 }
 

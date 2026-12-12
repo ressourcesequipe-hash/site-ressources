@@ -10,12 +10,9 @@
 //     chemins plus réactifs ne l'a déjà fait : la vérification opportuniste
 //     à chaque publication, et le bouton manuel de Coordination.
 //
-// Ce qui la rejoindra, sans nouvelle tâche planifiée (le palier Hobby en
-// limite le nombre, et l'architecture prévoit explicitement une tâche unique) :
-//   - Étape 2 : basculer les contenus `programmé` dont la date est atteinte,
-//     et les campagnes/bandeaux `actif` dont la date de fin est dépassée,
-//     puis appeler `demanderDeploiement()` — le même mécanisme que la
-//     publication manuelle, aucune logique de déploiement dupliquée.
+//   - publier les actualités programmées dont le jour est arrivé. Ici la
+//     tâche n'est pas un filet : c'est elle qui les met en ligne.
+//
 // Ce qui l'a rejointe depuis (Étape 3), sans nouvelle tâche planifiée :
 //   - requalifier en `incertain` les lignes `demande_emails` restées
 //     `en_cours` au-delà de quelques minutes ;
@@ -27,6 +24,7 @@
 import { demanderDeploiement, resoudreSiTermine, lireEtatDeploiement } from '../../lib/deploiement.js'
 import { messageSansDonnees } from '../../lib/demandes.js'
 import { rafraichirEnvoisOrphelins } from '../../lib/envoi-reponse.js'
+import { publierProgrammes } from '../../lib/programmation.js'
 import { limiteConservation } from '../../lib/avis.js'
 import { db } from '../../lib/db.js'
 import { avis, demandeVerrou } from '../../db/schema.js'
@@ -54,6 +52,16 @@ export default async function handler(req, res) {
     // que les étapes 2 et 3 s'ajouteront ici).
     console.error('[cron] résolution du déploiement :', e)
     resultats.deploiement = { erreur: e.message }
+  }
+
+  // Après la clôture du cycle précédent, pour que la mise en ligne reparte.
+  try {
+    const publiees = await publierProgrammes(db)
+    resultats.actualitesPubliees = publiees.length
+    if (publiees.length) await demanderDeploiement()
+  } catch (e) {
+    console.error('[cron] actualités programmées :', messageSansDonnees(e))
+    resultats.actualitesPubliees = { erreur: true }
   }
 
   try {
