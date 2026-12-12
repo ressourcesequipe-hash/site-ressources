@@ -5,7 +5,7 @@ import SEO from '../components/SEO'
 import { CarteAvis, NoteMoyenne } from '../components/BlocAvis'
 import { AVIS } from '../data/avis'
 import {
-  CONSERVATION_ANNEES, LIBELLES_PROFIL, MESSAGE_MAX, MESSAGE_MIN, MOTIFS_REFUS, PROFILS, libelleMois,
+  CONSERVATION_ANNEES, LIBELLES_PROFIL, MESSAGE_MAX, MESSAGE_MIN, MOTIFS_REFUS, PROFILS, URL_AVIS_GOOGLE, libelleMois,
 } from '../../lib/avis'
 
 // Page d'arrivée du QR code et du lien envoyé par SMS ou email : le
@@ -103,6 +103,7 @@ function FormulaireAvis() {
   const [etat, setEtat] = useState(null)
   const [erreur, setErreur] = useState(null)
   const merci = useRef(null)
+  const [copie, setCopie] = useState(null)
   const maj = (cle, v) => setForm((f) => ({ ...f, [cle]: v }))
   const champ = (cle) => ({
     id: `avis-${cle}`,
@@ -132,6 +133,15 @@ function FormulaireAvis() {
     merci.current?.focus({ preventScroll: true })
     merci.current?.scrollIntoView({ behavior: 'instant', block: 'center' })
   }, [etat])
+
+  async function copier() {
+    try {
+      await navigator.clipboard.writeText(form.message.trim())
+      setCopie('Texte copié. Il ne reste qu’à le coller sur Google.')
+    } catch {
+      setCopie('La copie a été bloquée par votre navigateur.')
+    }
+  }
 
   async function envoyer(e) {
     e.preventDefault()
@@ -164,7 +174,32 @@ function FormulaireAvis() {
             ? 'Il est bien arrivé. Nous le relisons, et il paraîtra sur cette page sous 15 jours au plus.'
             : "Il est bien arrivé. Il restera entre vous et l'équipe, et ne sera pas publié."}
         </p>
-        <Link to="/" className="btn-kaki mt-6">Retour à l'accueil</Link>
+
+        {/* Même proposition pour tous, sans condition sur la note. */}
+        <div className="mt-7 border-t border-beige pt-6">
+          <p className="font-semibold text-terre">Voulez-vous aussi le partager sur Google&nbsp;?</p>
+          <p className="mt-2 text-sm leading-relaxed text-terre/65">
+            Cela aide les habitants du territoire à nous trouver. Il faut un compte Google, et votre
+            avis y sera public, avec le nom de ce compte.
+          </p>
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href={URL_AVIS_GOOGLE} target="_blank" rel="noopener noreferrer" className="btn-ocre">
+              Laisser un avis sur Google
+            </a>
+            <button
+              type="button"
+              onClick={copier}
+              className="border border-kaki px-6 py-3 text-sm font-medium text-kaki transition-colors hover:border-ocre hover:text-ocre"
+            >
+              Copier mon texte
+            </button>
+          </div>
+          <p className="mt-2 min-h-[20px] text-sm text-kaki" aria-live="polite">{copie}</p>
+        </div>
+
+        <Link to="/" className="mt-4 inline-block text-sm text-kaki underline underline-offset-4 hover:text-ocre">
+          Retour à l'accueil
+        </Link>
       </div>
     )
   }
