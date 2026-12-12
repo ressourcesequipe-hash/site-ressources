@@ -58,7 +58,7 @@ export default function PointsCollecte() {
   return (
     <div>
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Corriger un horaire ou une adresse ici suffit : l'information n'est saisie qu'à
           un seul endroit, et se répercute partout où le point apparaît sur le site.
@@ -98,7 +98,7 @@ export default function PointsCollecte() {
               : "Aucun point de collecte pour l'instant."}
           </p>
           {peutCreer && !recherche && !filtreType && !filtreStatut && (
-            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un point » en haut à droite.</p>
+            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un point » en haut de la page.</p>
           )}
         </div>
       )}

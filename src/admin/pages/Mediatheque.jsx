@@ -49,7 +49,7 @@ export default function Mediatheque() {
     <div>
       {message && <div className="mb-5"><Message type={message.type}>{message.texte}</Message></div>}
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Les images déposées ici sont publiques dès leur mise en ligne.
           N'y placez jamais de document confidentiel ni de pièce jointe reçue

@@ -59,12 +59,12 @@ export default function Ateliers() {
     <div>
       <BandeauNonBranche quoi="les ateliers enregistrés ici" />
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Un atelier momentanément non proposé reste consultable sur le site, avec
           l'explication : il n'y a pas besoin de le dépublier pour le signaler.
         </p>
-        <div className="flex shrink-0 gap-2.5">
+        <div className="flex flex-wrap sm:shrink-0 gap-2.5">
           {peutGerer && (
             <Link to="/admin/ateliers/categories"
               className="px-4 py-2.5 rounded-lg border border-beige-dark text-[13.5px] font-semibold text-terre hover:border-ocre transition-colors">
@@ -108,7 +108,7 @@ export default function Ateliers() {
               : "Aucun atelier pour l'instant."}
           </p>
           {peutCreer && !recherche && !filtreStatut && !filtreDisponible && (
-            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un atelier » en haut à droite.</p>
+            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un atelier » en haut de la page.</p>
           )}
         </div>
       )}

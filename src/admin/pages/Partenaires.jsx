@@ -54,7 +54,7 @@ export default function Partenaires() {
   return (
     <div>
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Une seule fiche par organisation, quel que soit son rôle : une commune peut
           être partenaire et accueillir un point de collecte sans être saisie deux fois.
@@ -94,7 +94,7 @@ export default function Partenaires() {
               : "Aucun partenaire pour l'instant."}
           </p>
           {peutCreer && !recherche && !filtreType && !filtreStatut && (
-            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un partenaire » en haut à droite.</p>
+            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter un partenaire » en haut de la page.</p>
           )}
         </div>
       )}

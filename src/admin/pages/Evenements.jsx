@@ -68,7 +68,7 @@ export default function Evenements() {
     <div>
       <BandeauNonBranche quoi="les événements enregistrés ici" />
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Les événements passés sortent d'eux-mêmes des « à venir » : leur état se
           déduit des dates, vous n'avez rien à changer une fois la date passée.
@@ -115,7 +115,7 @@ export default function Evenements() {
           </p>
           {peutCreer && !recherche && !filtreStatut && (
             <p className="text-terre/50 text-[13px]">
-              Commencez par « Ajouter un événement » en haut à droite.
+              Commencez par « Ajouter un événement » en haut de la page.
             </p>
           )}
         </div>

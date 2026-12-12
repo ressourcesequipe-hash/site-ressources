@@ -81,7 +81,7 @@ export default function Actualites() {
   return (
     <div>
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Un brouillon reste modifiable autant que nécessaire ; publier fige l’article
           et l’enregistre comme prêt à paraître.
@@ -143,7 +143,7 @@ export default function Actualites() {
           </p>
           {peutCreer && !recherche && !filtreStatut && !filtreCategorie && (
             <p className="text-terre/50 text-[13px]">
-              Commencez par « Ajouter une actualité » en haut à droite.
+              Commencez par « Ajouter une actualité » en haut de la page.
             </p>
           )}
         </div>

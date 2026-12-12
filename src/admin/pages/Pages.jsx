@@ -43,7 +43,7 @@ export default function Pages() {
   return (
     <div>
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Les pages signalées « juridique » engagent l'association : seules la
           Coordination et le Super administrateur peuvent les modifier, et toute
@@ -79,7 +79,7 @@ export default function Pages() {
               : "Aucune page pour l'instant."}
           </p>
           {peutCreer && !recherche && !filtreStatut && (
-            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter une page » en haut à droite.</p>
+            <p className="text-terre/50 text-[13px]">Commencez par « Ajouter une page » en haut de la page.</p>
           )}
         </div>
       )}

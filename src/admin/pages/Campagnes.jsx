@@ -59,7 +59,7 @@ export default function Campagnes() {
     <div className="max-w-4xl">
       {message && <div className="mb-5"><Message type={message.type}>{message.texte}</Message></div>}
 
-      <div className="flex items-start justify-between gap-4 mb-5">
+      <div className="flex flex-col sm:flex-row items-start justify-between gap-4 mb-5">
         <p className="text-sm text-terre/70 max-w-xl leading-relaxed">
           Un bandeau apparaît et disparaît tout seul aux dates que vous indiquez.
           L'interrupteur, lui, agit immédiatement : c'est ce qu'il faut pour couper
@@ -87,7 +87,7 @@ export default function Campagnes() {
           <p className="text-terre/70 text-sm mb-1">Aucune campagne pour l'instant.</p>
           {peutGerer && (
             <p className="text-terre/50 text-[13px]">
-              Commencez par « Nouvelle campagne » en haut à droite.
+              Commencez par « Nouvelle campagne » en haut de la page.
             </p>
           )}
         </div>
