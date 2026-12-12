@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { authClient } from '../lib/authClient'
+import ChampMotDePasse from '../components/ChampMotDePasse'
 
 // Définition du mot de passe depuis un lien reçu par email — §21, §26.
 //
@@ -49,7 +50,7 @@ export default function DefinirMotDePasse() {
 
     if (error) {
       return setErreur(
-        "Ce lien n'est plus valable : il a peut-être déjà servi, ou dépassé les 48 heures. Demandez une nouvelle invitation à la personne qui vous a créé l'accès."
+        "Ce lien n'est plus valable : il a peut-être déjà servi, ou dépassé les 48 heures. Demandez un nouveau lien depuis « Mot de passe oublié »."
       )
     }
     navigate('/admin/connexion', {
@@ -82,11 +83,10 @@ export default function DefinirMotDePasse() {
           <>
             <p className="text-[13.5px] text-terre/70 leading-relaxed mb-5">
               Ce lien n'est pas valable. Il a peut-être déjà servi, ou dépassé les
-              48 heures. Demandez une nouvelle invitation à la personne qui vous a
-              créé l'accès.
+              48 heures. Vous pouvez en demander un nouveau.
             </p>
-            <Link to="/admin/connexion" className="btn-ocre w-full inline-block text-center">
-              Aller à la connexion
+            <Link to="/admin/mot-de-passe-oublie" className="btn-ocre w-full inline-block text-center">
+              Recevoir un nouveau lien
             </Link>
           </>
         ) : (
@@ -101,8 +101,8 @@ export default function DefinirMotDePasse() {
                 <label htmlFor="mdp" className="block text-xs font-medium text-terre/60 mb-1.5">
                   Mot de passe
                 </label>
-                <input
-                  id="mdp" type="password" required autoComplete="new-password"
+                <ChampMotDePasse
+                  id="mdp" required autoComplete="new-password"
                   value={motDePasse} onChange={(e) => setMotDePasse(e.target.value)}
                   disabled={envoi} className="input-field w-full"
                 />
@@ -111,8 +111,8 @@ export default function DefinirMotDePasse() {
                 <label htmlFor="mdp2" className="block text-xs font-medium text-terre/60 mb-1.5">
                   Confirmez le mot de passe
                 </label>
-                <input
-                  id="mdp2" type="password" required autoComplete="new-password"
+                <ChampMotDePasse
+                  id="mdp2" required autoComplete="new-password"
                   value={confirmation} onChange={(e) => setConfirmation(e.target.value)}
                   disabled={envoi} className="input-field w-full"
                 />

@@ -25,6 +25,7 @@ import Utilisateurs from './pages/Utilisateurs'
 import Mediatheque from './pages/Mediatheque'
 import Campagnes from './pages/Campagnes'
 import DefinirMotDePasse from './pages/DefinirMotDePasse'
+import MotDePasseOublie from './pages/MotDePasseOublie'
 import DemandeFiche from './pages/DemandeFiche'
 
 // Chargé paresseusement depuis src/routes.jsx (React.lazy) : un visiteur du
@@ -39,9 +40,11 @@ export default function AdminRoutes() {
     <ErreurAuth>
       <Routes>
         <Route path="connexion" element={<Connexion />} />
-        {/* Seule autre page accessible sans session : elle ne donne accès à
-            rien, elle transmet à better-auth un jeton qu'il a émis lui-même,
-            à usage unique et valable 48 heures. */}
+        {/* Les deux autres pages accessibles sans session. Elles ne donnent
+            accès à rien : l'une demande l'envoi d'un lien, l'autre transmet à
+            better-auth le jeton qu'il a émis lui-même, à usage unique et
+            valable 48 heures. */}
+        <Route path="mot-de-passe-oublie" element={<MotDePasseOublie />} />
         <Route path="definir-mot-de-passe" element={<DefinirMotDePasse />} />
 
         <Route element={<ProtectedRoute titre="Tableau de bord" />}>

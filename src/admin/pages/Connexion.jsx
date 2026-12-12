@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { authClient } from '../lib/authClient'
+import ChampMotDePasse from '../components/ChampMotDePasse'
 
 export default function Connexion() {
   const navigate = useNavigate()
@@ -79,9 +80,8 @@ export default function Connexion() {
             <label htmlFor="mot-de-passe" className="block text-xs font-medium text-terre/60 mb-1.5">
               Mot de passe
             </label>
-            <input
+            <ChampMotDePasse
               id="mot-de-passe"
-              type="password"
               required
               autoComplete="current-password"
               value={motDePasse}
@@ -96,6 +96,14 @@ export default function Connexion() {
           <button type="submit" className="btn-ocre w-full" disabled={envoi}>
             {envoi ? 'Connexion…' : 'Se connecter'}
           </button>
+
+          <Link
+            to="/admin/mot-de-passe-oublie"
+            state={{ email }}
+            className="block text-center text-[13px] text-olive font-semibold hover:underline"
+          >
+            Mot de passe oublié ?
+          </Link>
         </form>
       </div>
     </div>

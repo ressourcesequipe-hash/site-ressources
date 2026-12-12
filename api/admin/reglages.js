@@ -6,13 +6,14 @@
 // échouer le déploiement du 21/09/2026. Neuf sont déjà prises ; leur en
 // donner une par module de réglage épuiserait la marge en trois écrans.
 //
-// Aujourd'hui : campagnes (§19) et avis. Rejoindront ce fichier : navigation (§18),
+// Aujourd'hui : campagnes (§19), avis et textes du mode édition. Rejoindront ce fichier : navigation (§18),
 // SEO (§20), historique (§23).
 
 import campagnes from '../../lib/modules/campagnes.js'
 import avis from '../../lib/modules/avis.js'
+import textes from '../../lib/modules/textes.js'
 
-const MODULES = { campagnes, avis }
+const MODULES = { campagnes, avis, textes }
 
 export default async function handler(req, res) {
   const nom = req.query?.module

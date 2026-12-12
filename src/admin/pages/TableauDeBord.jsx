@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { appelerApi } from '../lib/api'
 import { authClient } from '../lib/authClient'
 import { Message } from '../components/Formulaire'
+import { activerModeEdition } from '../../textes/modeEdition'
 import { cheminLisible, nombreLisible, provenanceLisible, tendance } from '../../../lib/statistiques.js'
 
 // Tableau de bord — §7 du cahier des charges.
@@ -35,6 +36,26 @@ export default function TableauDeBord() {
         Bonjour {session?.user.name} — connecté avec le rôle{' '}
         <span className="font-semibold">{session?.user.role}</span>.
       </p>
+
+      {/* Confort d'affichage seulement : l'API vérifie le droit de son côté. */}
+      {['super_admin', 'coordination'].includes(session?.user.role) && (
+        <section className="mb-8 bg-white border border-beige-dark rounded-2xl p-6 flex flex-wrap items-center justify-between gap-4">
+          <div className="max-w-xl">
+            <h2 className="font-serif text-lg text-terre mb-1">Modifier les textes du site</h2>
+            <p className="text-[13px] text-terre/65 leading-relaxed">
+              Cliquez sur un texte, directement sur la page, pour le réécrire. Les visiteurs
+              voient vos changements après « Mettre en ligne ».
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={activerModeEdition}
+            className="px-5 py-2.5 rounded-lg bg-ocre text-white text-[13.5px] font-semibold hover:bg-ocre-dark transition-colors"
+          >
+            Activer le mode édition
+          </button>
+        </section>
+      )}
 
       <section>
         <h2 className="font-serif text-lg text-terre mb-1">Statistiques</h2>

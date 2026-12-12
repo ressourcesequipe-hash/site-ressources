@@ -57,7 +57,7 @@ function conserverExistant(raison) {
     fs.writeFileSync(
       CIBLE,
       JSON.stringify(
-        { maj: null, actualites: [], campagnes: [], organisations: { confirmes: [], cooperations: [] }, pointsCollecte: [], pages: [], avis: [] },
+        { maj: null, actualites: [], campagnes: [], organisations: { confirmes: [], cooperations: [] }, pointsCollecte: [], pages: [], avis: [], textes: {} },
         null,
         2
       ) + '\n'
@@ -172,6 +172,20 @@ try {
   try { avisPublies = JSON.parse(fs.readFileSync(CIBLE, 'utf-8')).avis ?? [] } catch { /* premier export */ }
 }
 
+// Textes modifiés en mode édition. Comme pour les avis : aucun est un état
+// normal, et une erreur conserve ceux du fichier précédent.
+let textes = {}
+try {
+  const { texteSite } = await import('../db/schema.js')
+  const { cleTexte } = await import('../lib/textes.js')
+  const lignes = await db.select().from(texteSite).orderBy(asc(texteSite.portee), asc(texteSite.original))
+  textes = Object.fromEntries(lignes.map((t) => [cleTexte(t.portee, t.original), t.valeur]))
+} catch (e) {
+  const bref = String(e.message || e).split(/\bparams:/)[0].split('\n')[0].slice(0, 160)
+  console.warn(`[contenus] Textes modifiés non exportés (${bref}).`)
+  try { textes = JSON.parse(fs.readFileSync(CIBLE, 'utf-8')).textes ?? {} } catch { /* premier export */ }
+}
+
 let actualites = []
 let organisations = []
 let campagnes = []
@@ -234,6 +248,7 @@ const sortie = {
   pointsCollecte: pointsCollecte.map(versPointPublic),
   pages,
   avis: avisPublies,
+  textes,
   organisations: {
     confirmes: organisations
       .filter((o) => STATUTS_FORMALISES.includes(o.statutPartenariat))
@@ -250,5 +265,6 @@ console.log(
     `${sortie.organisations.confirmes.length} partenaire(s) confirmé(s), ` +
     `${sortie.organisations.cooperations.length} coopération(s) en cours, ` +
     `${sortie.campagnes.length} campagne(s) active(s), ` +
-    `${sortie.pointsCollecte.length} point(s) de collecte, ${sortie.pages.length} page(s), ${sortie.avis.length} avis.`
+    `${sortie.pointsCollecte.length} point(s) de collecte, ${sortie.pages.length} page(s), ${sortie.avis.length} avis, ` +
+    `${Object.keys(sortie.textes).length} texte(s) modifié(s).`
 )

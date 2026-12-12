@@ -1,7 +1,21 @@
+import { lazy, Suspense } from 'react'
 import { BrowserRouter, useLocation } from 'react-router-dom'
 import { Analytics } from '@vercel/analytics/react'
 import AppRoutes, { estProjection } from './routes'
 import BandeauConsentement from './components/BandeauConsentement'
+import { modeEditionActif } from './textes/modeEdition'
+
+// Chargé seulement si l'équipe a activé le mode édition depuis le back-office.
+const ModeEdition = lazy(() => import('./admin/edition/ModeEdition'))
+
+function Site() {
+  if (!modeEditionActif()) return <AppRoutes />
+  return (
+    <Suspense fallback={null}>
+      <ModeEdition><AppRoutes /></ModeEdition>
+    </Suspense>
+  )
+}
 
 // Mesure d'audience — Vercel Web Analytics.
 //
@@ -33,6 +47,8 @@ import BandeauConsentement from './components/BandeauConsentement'
 function ecarterBackOffice(evenement) {
   try {
     const chemin = new URL(evenement.url).pathname
+    // Le travail de l'équipe en mode édition n'est pas une visite.
+    if (modeEditionActif()) return null
     if (chemin === '/admin' || chemin.startsWith('/admin/') || estProjection(chemin)) return null
   } catch {
     // URL illisible : on laisse passer plutôt que de perdre la mesure.
@@ -42,15 +58,16 @@ function ecarterBackOffice(evenement) {
 
 // Ni demande de consentement ni mesure sur l'écran de projection : il n'a pas de
 // visiteurs, et une fenêtre de cookies n'a rien à faire devant une salle.
+// En mode édition non plus : elle recouvrirait les textes à modifier.
 function Consentement() {
   const { pathname } = useLocation()
-  return estProjection(pathname) ? null : <BandeauConsentement />
+  return estProjection(pathname) || modeEditionActif() ? null : <BandeauConsentement />
 }
 
 export default function App() {
   return (
     <BrowserRouter>
-      <AppRoutes />
+      <Site />
       <Analytics beforeSend={ecarterBackOffice} />
       {/* Google Analytics ne se charge qu'après un accord explicite : tout
           passe par ce composant, qui porte aussi la demande. Vercel Web

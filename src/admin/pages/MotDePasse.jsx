@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { authClient } from '../lib/authClient'
+import ChampMotDePasse from '../components/ChampMotDePasse'
 
 // Changement de mot de passe — §21 et §24.7 du cahier des charges.
 //
@@ -157,9 +158,8 @@ function Champ({ id, label, valeur, onChange, autoComplete, aide, erreur }) {
       <label htmlFor={id} className="block text-[13px] font-semibold text-terre mb-1.5">
         {label}
       </label>
-      <input
+      <ChampMotDePasse
         id={id}
-        type="password"
         value={valeur}
         autoComplete={autoComplete}
         onChange={(e) => onChange(e.target.value)}

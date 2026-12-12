@@ -21,6 +21,7 @@ import {
   integer,
   serial,
   jsonb,
+  unique,
   uniqueIndex,
 } from 'drizzle-orm/pg-core'
 import { sql } from 'drizzle-orm'
@@ -753,6 +754,24 @@ export const demandeVerrou = pgTable('demande_verrous', {
   verrouilleLe: timestamp('verrouille_le').notNull().defaultNow(),
   expireLe: timestamp('expire_le').notNull(),
 })
+
+// ── Textes modifiés en mode édition ──────────────────────────────────────
+//
+// Uniquement les remplacements : le texte d'origine reste dans les pages (voir
+// lib/textes.js). Supprimer une ligne rétablit donc l'original.
+
+export const texteSite = pgTable(
+  'textes_site',
+  {
+    id: serial('id').primaryKey(),
+    portee: text('portee').notNull(), // adresse de la page, ou '*' partout
+    original: text('original').notNull(),
+    valeur: text('valeur').notNull(),
+    modifieParId: text('modifie_par_id').references(() => user.id),
+    majLe: timestamp('maj_le').notNull().defaultNow(),
+  },
+  (t) => [unique('textes_site_portee_original').on(t.portee, t.original)]
+)
 
 // ── Avis (acheteurs, bénéficiaires, donateurs, participants) ─────────────
 //
